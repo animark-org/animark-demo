@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: animark-org/github-action@906f63a7a82b8dfe14a05ecaf70c133c60316b74 # v1.1.0
+      - uses: animark-org/github-action@8db6c786c7bda60e5c2d26b884ed9177bbe3258a # v1.1.1
         with:
           files: '**/*.animark,**/*.amk'
           fail_on: warning
