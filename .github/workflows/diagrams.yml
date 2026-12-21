@@ -1,0 +1,25 @@
+name: AniMark
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: animark-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  diagrams:
+    name: Architecture lint gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: animark-org/github-action@906f63a7a82b8dfe14a05ecaf70c133c60316b74 # v1.1.0
+        with:
+          files: '**/*.animark,**/*.amk'
+          fail_on: warning
+          previews: true
+          style: true

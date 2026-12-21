@@ -1,0 +1,10 @@
+flowchart
+title Checkout request path
+description Where a checkout request goes today
+
+node web : Web App { role: actor }
+node api : Orders API { role: service, current: true }
+node db : Orders DB { role: store }
+
+web -> api : POST /orders { particles: true }
+api -> db : SQL
