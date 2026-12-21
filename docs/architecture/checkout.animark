@@ -1,10 +1,12 @@
 flowchart
 title Checkout request path
-description Where a checkout request goes today
+description The orders API now reads through a cache
 
 node web : Web App { role: actor }
 node api : Orders API { role: service, current: true }
+node cache : Redis Cache { role: store }
 node db : Orders DB { role: store }
 
 web -> api : POST /orders { particles: true }
-api -> db : SQL
+api -> cache : Read
+api -> db : Write
