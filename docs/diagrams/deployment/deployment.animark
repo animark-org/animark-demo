@@ -1,0 +1,30 @@
+deployment
+title harbor-orders deployment
+
+node dev : Deploy workflow { shape: circle }
+node ingress : Ingress harbor-orders
+node svc : Service harbor-orders-api
+
+box k8s : Kubernetes {
+    node api : Deployment harbor-orders-api (3 replicas)
+    node secret : Secret harbor-orders-db
+}
+
+box compose : Docker Compose {
+    node capi : api
+    node worker : worker
+    node db : postgres:16
+    node cache : redis:7
+    node queue : rabbitmq:3-management
+}
+
+dev -> api : kubectl apply
+ingress -> svc : port 80
+svc -> api : targetPort 8080
+secret -> api : DATABASE_URL
+
+capi -> db : DATABASE_URL
+capi -> cache : REDIS_URL
+capi -> queue : AMQP_URL
+worker -> queue : AMQP_URL
+worker -> db : DATABASE_URL

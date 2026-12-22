@@ -1,0 +1,28 @@
+sequence
+title POST /orders call chain
+
+actor Client : Client
+actor Server : HTTP server
+actor Orders : OrderService
+actor Validation : validateCheckout
+actor Inventory : InventoryService
+actor Risk : RiskService
+actor Repo : OrderRepository
+actor Payments : TidewaterPayClient
+actor Queue : RabbitQueue
+
+Client -> Server : POST /orders
+Server -> Orders : placeOrder(input)
+Orders -> Validation : validateCheckout(order, customer)
+Validation -> Inventory : available(productId)
+Inventory -> Validation : stock
+Validation -> Risk : assess(customer, order)
+Risk -> Validation : ALLOW / REVIEW / DENY
+Validation -> Orders : ValidationResult
+Orders -> Inventory : reserve(productId, quantity)
+Orders -> Payments : charge(orderId, totalCents)
+Payments -> Orders : Payment (approved)
+Orders -> Repo : save(order)
+Orders -> Queue : publish(order.paid / order.payment_failed)
+Orders -> Server : Order
+Server -> Client : 201 PAID / 422

@@ -1,0 +1,61 @@
+class
+title harbor-orders core classes
+
+class OrderRepository {
+    +findById(id): Order
+    +save(item): void
+    +listByCustomer(customerId): Order[]
+}
+class PaymentGateway {
+    +charge(orderId, amountCents): Payment
+}
+class MessageQueue {
+    +publish(topic, payload): void
+}
+class BaseEntity {
+    +id: string
+    +createdAt: Date
+    +updatedAt: Date
+    +touch(): void
+}
+class Customer {
+    +email: string
+    +riskScore: number
+}
+class Order {
+    +customerId: string
+    +status: OrderStatus
+    +lines: OrderLine[]
+    +totalCents: number
+    +transition(next): void
+}
+class OrderLine {
+    +productId: string
+    +quantity: number
+    +unitCents: number
+    +totalCents: number
+}
+class Payment {
+    +orderId: string
+    +amountCents: number
+    +approved: boolean
+}
+class OrderService {
+    +placeOrder(input): Order
+    +getOrder(id): Order
+}
+class CachedOrderRepository
+class TidewaterPayClient
+class RabbitQueue
+
+Customer --|> BaseEntity
+Order --|> BaseEntity
+Payment --|> BaseEntity
+CachedOrderRepository ..|> OrderRepository
+TidewaterPayClient ..|> PaymentGateway
+RabbitQueue ..|> MessageQueue
+Order *-- OrderLine : lines
+OrderService --> OrderRepository
+OrderService --> PaymentGateway
+OrderService --> MessageQueue
+OrderService ..> Order

@@ -1,0 +1,47 @@
+er
+title harbor-orders data model
+
+node Customer : Customer {
+    string id PK
+    string email
+    int riskScore
+    datetime createdAt
+}
+node Order : Order {
+    string id PK
+    string customerId FK
+    string status
+    datetime createdAt
+}
+node OrderLine : OrderLine {
+    string id PK
+    string orderId FK
+    string productId FK
+    int quantity
+    int unitCents
+}
+node Product : Product {
+    string id PK
+    string sku
+    string name
+    int priceCents
+}
+node Stock : Stock {
+    string id PK
+    string productId FK
+    int available
+    int reserved
+}
+node Payment : Payment {
+    string id PK
+    string orderId FK
+    int amountCents
+    boolean approved
+    datetime createdAt
+}
+
+Customer ||--o{ Order : places
+Order ||--o{ OrderLine : contains
+Product ||--o{ OrderLine : ordered_as
+Product ||--o| Stock : has
+Order ||--o{ Payment : paid_by

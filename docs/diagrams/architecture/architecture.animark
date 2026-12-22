@@ -1,0 +1,28 @@
+architecture
+title harbor-orders architecture
+
+group app(cloud)[harbor-orders app]
+service server(server)[HTTP server] in app
+service orders(server)[OrderService] in app
+service validation(server)[Checkout validation] in app
+service inventory(server)[InventoryService] in app
+service risk(server)[RiskService] in app
+service repo(server)[CachedOrderRepository] in app
+service pay(server)[TidewaterPayClient] in app
+service queue(server)[RabbitQueue] in app
+service cache(database)[RedisCache]
+service db(database)[PostgresClient]
+service gateway(internet)[Tidewater Pay]
+service broker(server)[RabbitMQ]
+
+server:B --> T:orders [POST /orders, GET /orders/:id] { particles: true }
+orders:B --> T:validation [validate]
+validation:B --> T:inventory [stock]
+validation:R --> L:risk [assess]
+orders:B --> T:repo [save / find]
+orders:R --> L:pay [charge]
+orders:L --> R:queue [publish]
+repo:B --> T:cache [cache-aside]
+repo:B --> T:db [SQL]
+pay:R --> L:gateway [POST /v1/charges]
+queue:B --> T:broker [events]

@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1841 783" width="1841" height="783"><rect width="100%" height="100%" fill="#FAF8F5"/><g id="OrderRepository" class="class-node" opacity="1"><g><defs>
+<filter id="OrderRepository_filter_0" filterUnits="userSpaceOnUse" x="1079" y="310" width="369" height="179">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="OrderRepository_filter_1" filterUnits="userSpaceOnUse" x="1098" y="329" width="331" height="141">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1118 337 L 1409 337 C 1415.6274169976 337 1421 342.3725830024 1421 349 L 1421 450 C 1421 456.6274169976 1415.6274169976 462 1409 462 L 1118 462 C 1111.3725830024 462 1106 456.6274169976 1106 450 L 1106 349 C 1106 342.3725830024 1111.3725830024 337 1118 337 Z" fill="#FFFFFF" filter="url(#OrderRepository_filter_0)" />
+<path d=" M 1118 337 L 1409 337 C 1415.6274169976 337 1421 342.3725830024 1421 349 L 1421 450 C 1421 456.6274169976 1415.6274169976 462 1409 462 L 1118 462 C 1111.3725830024 462 1106 456.6274169976 1106 450 L 1106 349 C 1106 342.3725830024 1111.3725830024 337 1118 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#OrderRepository_filter_1)" />
+<text x="1263.5" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">OrderRepository</text>
+<line x1="1106" y1="386" x2="1421" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="1122" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ findById(id) : Order</text>
+<text x="1122" y="424" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ save(item) : void</text>
+<text x="1122" y="444" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ listByCustomer(customerId) : Order[]</text></g></g>
+<g id="PaymentGateway" class="class-node" opacity="1"><g><defs>
+<filter id="PaymentGateway_filter_0" filterUnits="userSpaceOnUse" x="1444" y="310" width="384" height="139">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="PaymentGateway_filter_1" filterUnits="userSpaceOnUse" x="1463" y="329" width="346" height="101">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1483 337 L 1789 337 C 1795.6274169976 337 1801 342.3725830024 1801 349 L 1801 410 C 1801 416.6274169976 1795.6274169976 422 1789 422 L 1483 422 C 1476.3725830024 422 1471 416.6274169976 1471 410 L 1471 349 C 1471 342.3725830024 1476.3725830024 337 1483 337 Z" fill="#FFFFFF" filter="url(#PaymentGateway_filter_0)" />
+<path d=" M 1483 337 L 1789 337 C 1795.6274169976 337 1801 342.3725830024 1801 349 L 1801 410 C 1801 416.6274169976 1795.6274169976 422 1789 422 L 1483 422 C 1476.3725830024 422 1471 416.6274169976 1471 410 L 1471 349 C 1471 342.3725830024 1476.3725830024 337 1483 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#PaymentGateway_filter_1)" />
+<text x="1636" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">PaymentGateway</text>
+<line x1="1471" y1="386" x2="1801" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="1487" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ charge(orderId, amountCents) : Payment</text></g></g>
+<g id="MessageQueue" class="class-node" opacity="1"><g><defs>
+<filter id="MessageQueue_filter_0" filterUnits="userSpaceOnUse" x="758" y="310" width="325" height="139">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="MessageQueue_filter_1" filterUnits="userSpaceOnUse" x="777" y="329" width="287" height="101">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 797 337 L 1044 337 C 1050.6274169976 337 1056 342.3725830024 1056 349 L 1056 410 C 1056 416.6274169976 1050.6274169976 422 1044 422 L 797 422 C 790.3725830024 422 785 416.6274169976 785 410 L 785 349 C 785 342.3725830024 790.3725830024 337 797 337 Z" fill="#FFFFFF" filter="url(#MessageQueue_filter_0)" />
+<path d=" M 797 337 L 1044 337 C 1050.6274169976 337 1056 342.3725830024 1056 349 L 1056 410 C 1056 416.6274169976 1050.6274169976 422 1044 422 L 797 422 C 790.3725830024 422 785 416.6274169976 785 410 L 785 349 C 785 342.3725830024 790.3725830024 337 797 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#MessageQueue_filter_1)" />
+<text x="920.5" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">MessageQueue</text>
+<line x1="785" y1="386" x2="1056" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="801" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ publish(topic, payload) : void</text></g></g>
+<g id="BaseEntity" class="class-node" opacity="1"><g><defs>
+<filter id="BaseEntity_filter_0" filterUnits="userSpaceOnUse" x="258.1666666666667" y="69" width="234" height="215">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="BaseEntity_filter_1" filterUnits="userSpaceOnUse" x="277.1666666666667" y="88" width="196" height="177">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 297.1666666666667 96 L 453.1666666666667 96 C 459.7940836642667 96 465.1666666666667 101.3725830024 465.1666666666667 108 L 465.1666666666667 245 C 465.1666666666667 251.6274169976 459.7940836642667 257 453.1666666666667 257 L 297.1666666666667 257 C 290.5392496690667 257 285.1666666666667 251.6274169976 285.1666666666667 245 L 285.1666666666667 108 C 285.1666666666667 101.3725830024 290.5392496690667 96 297.1666666666667 96 Z" fill="#FFFFFF" filter="url(#BaseEntity_filter_0)" />
+<path d=" M 297.1666666666667 96 L 453.1666666666667 96 C 459.7940836642667 96 465.1666666666667 101.3725830024 465.1666666666667 108 L 465.1666666666667 245 C 465.1666666666667 251.6274169976 459.7940836642667 257 453.1666666666667 257 L 297.1666666666667 257 C 290.5392496690667 257 285.1666666666667 251.6274169976 285.1666666666667 245 L 285.1666666666667 108 C 285.1666666666667 101.3725830024 290.5392496690667 96 297.1666666666667 96 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#BaseEntity_filter_1)" />
+<text x="375.1666666666667" y="121" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">BaseEntity</text>
+<line x1="285.1666666666667" y1="145" x2="465.1666666666667" y2="145" stroke="#E4E0DA" stroke-width="1" />
+<text x="301.1666666666667" y="163" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ id : string</text>
+<text x="301.1666666666667" y="183" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ createdAt : Date</text>
+<text x="301.1666666666667" y="203" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ updatedAt : Date</text>
+<line x1="285.1666666666667" y1="221" x2="465.1666666666667" y2="221" stroke="#E4E0DA" stroke-width="1" />
+<text x="301.1666666666667" y="239" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ touch() : void</text></g></g>
+<g id="Customer" class="class-node" opacity="1"><g><defs>
+<filter id="Customer_filter_0" filterUnits="userSpaceOnUse" x="13" y="310" width="235" height="159">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="Customer_filter_1" filterUnits="userSpaceOnUse" x="32" y="329" width="197" height="121">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 52 337 L 209 337 C 215.6274169976 337 221 342.3725830024 221 349 L 221 430 C 221 436.6274169976 215.6274169976 442 209 442 L 52 442 C 45.3725830024 442 40 436.6274169976 40 430 L 40 349 C 40 342.3725830024 45.3725830024 337 52 337 Z" fill="#FFFFFF" filter="url(#Customer_filter_0)" />
+<path d=" M 52 337 L 209 337 C 215.6274169976 337 221 342.3725830024 221 349 L 221 430 C 221 436.6274169976 215.6274169976 442 209 442 L 52 442 C 45.3725830024 442 40 436.6274169976 40 430 L 40 349 C 40 342.3725830024 45.3725830024 337 52 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#Customer_filter_1)" />
+<text x="130.5" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">Customer</text>
+<line x1="40" y1="386" x2="221" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="56" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ email : string</text>
+<text x="56" y="424" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ riskScore : number</text></g></g>
+<g id="Order" class="class-node" opacity="1"><g><defs>
+<filter id="Order_filter_0" filterUnits="userSpaceOnUse" x="490" y="310" width="272" height="235">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="Order_filter_1" filterUnits="userSpaceOnUse" x="509" y="329" width="234" height="197">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 529 337 L 723 337 C 729.6274169976 337 735 342.3725830024 735 349 L 735 506 C 735 512.6274169976 729.6274169976 518 723 518 L 529 518 C 522.3725830024 518 517 512.6274169976 517 506 L 517 349 C 517 342.3725830024 522.3725830024 337 529 337 Z" fill="#FFFFFF" filter="url(#Order_filter_0)" />
+<path d=" M 529 337 L 723 337 C 729.6274169976 337 735 342.3725830024 735 349 L 735 506 C 735 512.6274169976 729.6274169976 518 723 518 L 529 518 C 522.3725830024 518 517 512.6274169976 517 506 L 517 349 C 517 342.3725830024 522.3725830024 337 529 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#Order_filter_1)" />
+<text x="626" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">Order</text>
+<line x1="517" y1="386" x2="735" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="533" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ customerId : string</text>
+<text x="533" y="424" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ status : OrderStatus</text>
+<text x="533" y="444" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ lines : OrderLine[]</text>
+<text x="533" y="464" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ totalCents : number</text>
+<line x1="517" y1="482" x2="735" y2="482" stroke="#E4E0DA" stroke-width="1" />
+<text x="533" y="500" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ transition(next) : void</text></g></g>
+<g id="OrderLine" class="class-node" opacity="1"><g><defs>
+<filter id="OrderLine_filter_0" filterUnits="userSpaceOnUse" x="441.1" y="571" width="243" height="199">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="OrderLine_filter_1" filterUnits="userSpaceOnUse" x="460.1" y="590" width="205" height="161">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 480.1 598 L 645.1 598 C 651.7274169976 598 657.1 603.3725830024 657.1 610 L 657.1 731 C 657.1 737.6274169976 651.7274169976 743 645.1 743 L 480.1 743 C 473.47258300240003 743 468.1 737.6274169976 468.1 731 L 468.1 610 C 468.1 603.3725830024 473.47258300240003 598 480.1 598 Z" fill="#FFFFFF" filter="url(#OrderLine_filter_0)" />
+<path d=" M 480.1 598 L 645.1 598 C 651.7274169976 598 657.1 603.3725830024 657.1 610 L 657.1 731 C 657.1 737.6274169976 651.7274169976 743 645.1 743 L 480.1 743 C 473.47258300240003 743 468.1 737.6274169976 468.1 731 L 468.1 610 C 468.1 603.3725830024 473.47258300240003 598 480.1 598 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#OrderLine_filter_1)" />
+<text x="562.6" y="623" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">OrderLine</text>
+<line x1="468.1" y1="647" x2="657.1" y2="647" stroke="#E4E0DA" stroke-width="1" />
+<text x="484.1" y="665" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ productId : string</text>
+<text x="484.1" y="685" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ quantity : number</text>
+<text x="484.1" y="705" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ unitCents : number</text>
+<text x="484.1" y="725" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ totalCents : number</text></g></g>
+<g id="Payment" class="class-node" opacity="1"><g><defs>
+<filter id="Payment_filter_0" filterUnits="userSpaceOnUse" x="244" y="310" width="250" height="179">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="Payment_filter_1" filterUnits="userSpaceOnUse" x="263" y="329" width="212" height="141">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 283 337 L 455 337 C 461.6274169976 337 467 342.3725830024 467 349 L 467 450 C 467 456.6274169976 461.6274169976 462 455 462 L 283 462 C 276.3725830024 462 271 456.6274169976 271 450 L 271 349 C 271 342.3725830024 276.3725830024 337 283 337 Z" fill="#FFFFFF" filter="url(#Payment_filter_0)" />
+<path d=" M 283 337 L 455 337 C 461.6274169976 337 467 342.3725830024 467 349 L 467 450 C 467 456.6274169976 461.6274169976 462 455 462 L 283 462 C 276.3725830024 462 271 456.6274169976 271 450 L 271 349 C 271 342.3725830024 276.3725830024 337 283 337 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#Payment_filter_1)" />
+<text x="369" y="362" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">Payment</text>
+<line x1="271" y1="386" x2="467" y2="386" stroke="#E4E0DA" stroke-width="1" />
+<text x="287" y="404" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ orderId : string</text>
+<text x="287" y="424" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ amountCents : number</text>
+<text x="287" y="444" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ approved : boolean</text></g></g>
+<g id="OrderService" class="class-node" opacity="1"><g><defs>
+<filter id="OrderService_filter_0" filterUnits="userSpaceOnUse" x="968" y="69" width="287" height="159">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="OrderService_filter_1" filterUnits="userSpaceOnUse" x="987" y="88" width="249" height="121">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1007 96 L 1216 96 C 1222.6274169976 96 1228 101.3725830024 1228 108 L 1228 189 C 1228 195.6274169976 1222.6274169976 201 1216 201 L 1007 201 C 1000.3725830024 201 995 195.6274169976 995 189 L 995 108 C 995 101.3725830024 1000.3725830024 96 1007 96 Z" fill="#FFFFFF" filter="url(#OrderService_filter_0)" />
+<path d=" M 1007 96 L 1216 96 C 1222.6274169976 96 1228 101.3725830024 1228 108 L 1228 189 C 1228 195.6274169976 1222.6274169976 201 1216 201 L 1007 201 C 1000.3725830024 201 995 195.6274169976 995 189 L 995 108 C 995 101.3725830024 1000.3725830024 96 1007 96 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#OrderService_filter_1)" />
+<text x="1111.5" y="121" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">OrderService</text>
+<line x1="995" y1="145" x2="1228" y2="145" stroke="#E4E0DA" stroke-width="1" />
+<text x="1011" y="163" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ placeOrder(input) : Order</text>
+<text x="1011" y="183" text-anchor="start" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="normal" font-size="12px" fill="#1C1917">+ getOrder(id) : Order</text></g></g>
+<g id="CachedOrderRepository" class="class-node" opacity="1"><g><defs>
+<filter id="CachedOrderRepository_filter_0" filterUnits="userSpaceOnUse" x="910.0999999999999" y="571" width="281" height="103">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="CachedOrderRepository_filter_1" filterUnits="userSpaceOnUse" x="929.0999999999999" y="590" width="243" height="65">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 949.0999999999999 598 L 1152.1 598 C 1158.7274169976 598 1164.1 603.3725830024 1164.1 610 L 1164.1 635 C 1164.1 641.6274169976 1158.7274169976 647 1152.1 647 L 949.0999999999999 647 C 942.4725830023999 647 937.0999999999999 641.6274169976 937.0999999999999 635 L 937.0999999999999 610 C 937.0999999999999 603.3725830024 942.4725830023999 598 949.0999999999999 598 Z" fill="#FFFFFF" filter="url(#CachedOrderRepository_filter_0)" />
+<path d=" M 949.0999999999999 598 L 1152.1 598 C 1158.7274169976 598 1164.1 603.3725830024 1164.1 610 L 1164.1 635 C 1164.1 641.6274169976 1158.7274169976 647 1152.1 647 L 949.0999999999999 647 C 942.4725830023999 647 937.0999999999999 641.6274169976 937.0999999999999 635 L 937.0999999999999 610 C 937.0999999999999 603.3725830024 942.4725830023999 598 949.0999999999999 598 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#CachedOrderRepository_filter_1)" />
+<text x="1050.6" y="623" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">CachedOrderRepository</text></g></g>
+<g id="TidewaterPayClient" class="class-node" opacity="1"><g><defs>
+<filter id="TidewaterPayClient_filter_0" filterUnits="userSpaceOnUse" x="1187.1" y="571" width="246" height="103">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="TidewaterPayClient_filter_1" filterUnits="userSpaceOnUse" x="1206.1" y="590" width="208" height="65">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1226.1 598 L 1394.1 598 C 1400.7274169976 598 1406.1 603.3725830024 1406.1 610 L 1406.1 635 C 1406.1 641.6274169976 1400.7274169976 647 1394.1 647 L 1226.1 647 C 1219.4725830024 647 1214.1 641.6274169976 1214.1 635 L 1214.1 610 C 1214.1 603.3725830024 1219.4725830024 598 1226.1 598 Z" fill="#FFFFFF" filter="url(#TidewaterPayClient_filter_0)" />
+<path d=" M 1226.1 598 L 1394.1 598 C 1400.7274169976 598 1406.1 603.3725830024 1406.1 610 L 1406.1 635 C 1406.1 641.6274169976 1400.7274169976 647 1394.1 647 L 1226.1 647 C 1219.4725830024 647 1214.1 641.6274169976 1214.1 635 L 1214.1 610 C 1214.1 603.3725830024 1219.4725830024 598 1226.1 598 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#TidewaterPayClient_filter_1)" />
+<text x="1310.1" y="623" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">TidewaterPayClient</text></g></g>
+<g id="RabbitQueue" class="class-node" opacity="1"><g><defs>
+<filter id="RabbitQueue_filter_0" filterUnits="userSpaceOnUse" x="680.1" y="571" width="234" height="103">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="RabbitQueue_filter_1" filterUnits="userSpaceOnUse" x="699.1" y="590" width="196" height="65">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 719.1 598 L 875.1 598 C 881.7274169976 598 887.1 603.3725830024 887.1 610 L 887.1 635 C 887.1 641.6274169976 881.7274169976 647 875.1 647 L 719.1 647 C 712.4725830024 647 707.1 641.6274169976 707.1 635 L 707.1 610 C 707.1 603.3725830024 712.4725830024 598 719.1 598 Z" fill="#FFFFFF" filter="url(#RabbitQueue_filter_0)" />
+<path d=" M 719.1 598 L 875.1 598 C 881.7274169976 598 887.1 603.3725830024 887.1 610 L 887.1 635 C 887.1 641.6274169976 881.7274169976 647 875.1 647 L 719.1 647 C 712.4725830024 647 707.1 641.6274169976 707.1 635 L 707.1 610 C 707.1 603.3725830024 712.4725830024 598 719.1 598 Z" fill="none" stroke="#E4E0DA" stroke-width="2" filter="url(#RabbitQueue_filter_1)" />
+<text x="797.1" y="623" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="16px" fill="#1C1917">RabbitQueue</text></g></g>
+<g id="edge_Customer_BaseEntity_0" class="class-edge" opacity="1"><g><path d=" M 130.5 337 L 130.5 305 Q 130.5 297 138.5 297 L 321.83 297 Q 329.83 297 329.83 289 L 329.83 270" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 329.83 257 L 336.97999999999996 270 L 322.68 270 Z" fill="#F4F7FA" />
+<path d=" M 329.83 257 L 336.97999999999996 270 L 322.68 270 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_Order_BaseEntity_1" class="class-edge" opacity="1"><g><path d=" M 626 337 L 626 291 Q 626 283 618 283 L 426.6904761904762 283 Q 420.5 283 420.5 276.8095238095238 L 420.5 270" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 420.5 257 L 427.65 270 L 413.35 270 Z" fill="#F4F7FA" />
+<path d=" M 420.5 257 L 427.65 270 L 413.35 270 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_Payment_BaseEntity_2" class="class-edge" opacity="1"><g><path d=" M 375.17 337 L 375.17 270" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 375.17 257 L 382.32 270 L 368.02000000000004 270 Z" fill="#F4F7FA" />
+<path d=" M 375.17 257 L 382.32 270 L 368.02000000000004 270 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_CachedOrderRepository_OrderRepository_3" class="class-edge" opacity="1"><g><path d=" M 1142.1 598 L 1142.1 475" fill="none" stroke="#A8A29E" stroke-width="1.6" stroke-dasharray="6,4" stroke-dashoffset="-200" />
+<path d=" M 1142.1 462 L 1149.25 475 L 1134.9499999999998 475 Z" fill="#F4F7FA" />
+<path d=" M 1142.1 462 L 1149.25 475 L 1134.9499999999998 475 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_TidewaterPayClient_PaymentGateway_4" class="class-edge" opacity="1"><g><path d=" M 1310.1 598 L 1310.1 482 Q 1310.1 474 1318.1 474 L 1628 474 Q 1636 474 1636 466 L 1636 435" fill="none" stroke="#A8A29E" stroke-width="1.6" stroke-dasharray="6,4" stroke-dashoffset="-200" />
+<path d=" M 1636 422 L 1643.15 435 L 1628.85 435 Z" fill="#F4F7FA" />
+<path d=" M 1636 422 L 1643.15 435 L 1628.85 435 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_RabbitQueue_MessageQueue_5" class="class-edge" opacity="1"><g><path d=" M 858.8 598 L 858.8 435" fill="none" stroke="#A8A29E" stroke-width="1.6" stroke-dasharray="6,4" stroke-dashoffset="-200" />
+<path d=" M 858.8 422 L 865.9499999999999 435 L 851.65 435 Z" fill="#F4F7FA" />
+<path d=" M 858.8 422 L 865.9499999999999 435 L 851.65 435 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_Order_OrderLine_6" class="class-edge" opacity="1"><g><path d=" M 594.3 536 L 594.3 598" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 594.3 518 L 601.5 527 L 594.3 536 L 587.0999999999999 527 Z" fill="#A8A29E" />
+<path d=" M 594.3 518 L 601.5 527 L 594.3 536 L 587.0999999999999 527 Z" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<rect x="565.1999999999999" y="546.8" width="58.2" height="22.4" rx="4" fill="#F4F7FA" />
+<text x="594.3" y="558" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-style="italic" font-weight="normal" font-size="16px" fill="#1C1917">lines</text></g></g>
+<g id="edge_OrderService_OrderRepository_7" class="class-edge" opacity="1"><g><path d=" M 1158.75 201 L 1158.75 337" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 1153.25 328.2 L 1158.75 337 L 1164.25 328.2" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_OrderService_PaymentGateway_8" class="class-edge" opacity="1"><g><path d=" M 1228 148.5 L 1425 148.5 Q 1433 148.5 1433 156.5 L 1433 371.5 Q 1433 379.5 1441 379.5 L 1471 379.5" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 1462.2 385 L 1471 379.5 L 1462.2 374" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_OrderService_MessageQueue_9" class="class-edge" opacity="1"><g><path d=" M 1064.25 201 L 1064.25 282 Q 1064.25 290 1056.25 290 L 928.5 290 Q 920.5 290 920.5 298 L 920.5 337" fill="none" stroke="#A8A29E" stroke-width="1.6" />
+<path d=" M 915 328.2 L 920.5 337 L 926 328.2" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="edge_OrderService_Order_10" class="class-edge" opacity="1"><g><path d=" M 995 148.5 L 769 148.5 Q 761 148.5 761 156.5 L 761 419.5 Q 761 427.5 753 427.5 L 735 427.5" fill="none" stroke="#A8A29E" stroke-width="1.6" stroke-dasharray="6,4" stroke-dashoffset="-200" />
+<path d=" M 743.8 422 L 735 427.5 L 743.8 433" fill="none" stroke="#A8A29E" stroke-width="1.6" /></g></g>
+<g id="main_title_0" class="diagram-title"><g><text x="920.5" y="40" text-anchor="middle" dominant-baseline="hanging" font-family="Arial, -apple-system, system-ui, sans-serif" font-weight="600" font-size="20px" letter-spacing="-0.4" fill="#1C1917">harbor-orders core classes</text></g></g></svg>

@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2020 1386" width="2020" height="1386"><rect width="100%" height="100%" fill="#FAF8F5"/><g id="lifeline_Client" class="sequence-lifeline" opacity="1"><g><path d=" M 130 164 L 130 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Server" class="sequence-lifeline" opacity="1"><g><path d=" M 350 164 L 350 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Orders" class="sequence-lifeline" opacity="1"><g><path d=" M 570 164 L 570 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Validation" class="sequence-lifeline" opacity="1"><g><path d=" M 790 164 L 790 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Inventory" class="sequence-lifeline" opacity="1"><g><path d=" M 1010 164 L 1010 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Risk" class="sequence-lifeline" opacity="1"><g><path d=" M 1230 164 L 1230 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Repo" class="sequence-lifeline" opacity="1"><g><path d=" M 1450 164 L 1450 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Payments" class="sequence-lifeline" opacity="1"><g><path d=" M 1670 164 L 1670 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="lifeline_Queue" class="sequence-lifeline" opacity="1"><g><path d=" M 1890 164 L 1890 1388" fill="none" stroke="#D6D1CA" stroke-width="1" stroke-dasharray="4,4" stroke-dashoffset="0" /></g></g>
+<g id="Client" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Client_filter_0" filterUnits="userSpaceOnUse" x="18" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Client_filter_1" filterUnits="userSpaceOnUse" x="34" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 52 100 L 208 100 C 214.6274169976 100 220 105.3725830024 220 112 L 220 152 C 220 158.6274169976 214.6274169976 164 208 164 L 52 164 C 45.3725830024 164 40 158.6274169976 40 152 L 40 112 C 40 105.3725830024 45.3725830024 100 52 100 Z" fill="#FFFFFF" filter="url(#Client_filter_0)" />
+<path d=" M 52 100 L 208 100 C 214.6274169976 100 220 105.3725830024 220 112 L 220 152 C 220 158.6274169976 214.6274169976 164 208 164 L 52 164 C 45.3725830024 164 40 158.6274169976 40 152 L 40 112 C 40 105.3725830024 45.3725830024 100 52 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Client_filter_1)" />
+<text x="130" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">Client</text></g></g>
+<g id="Server" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Server_filter_0" filterUnits="userSpaceOnUse" x="238" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Server_filter_1" filterUnits="userSpaceOnUse" x="254" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 272 100 L 428 100 C 434.6274169976 100 440 105.3725830024 440 112 L 440 152 C 440 158.6274169976 434.6274169976 164 428 164 L 272 164 C 265.3725830024 164 260 158.6274169976 260 152 L 260 112 C 260 105.3725830024 265.3725830024 100 272 100 Z" fill="#FFFFFF" filter="url(#Server_filter_0)" />
+<path d=" M 272 100 L 428 100 C 434.6274169976 100 440 105.3725830024 440 112 L 440 152 C 440 158.6274169976 434.6274169976 164 428 164 L 272 164 C 265.3725830024 164 260 158.6274169976 260 152 L 260 112 C 260 105.3725830024 265.3725830024 100 272 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Server_filter_1)" />
+<text x="350" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">HTTP server</text></g></g>
+<g id="Orders" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Orders_filter_0" filterUnits="userSpaceOnUse" x="458" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Orders_filter_1" filterUnits="userSpaceOnUse" x="474" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 492 100 L 648 100 C 654.6274169976 100 660 105.3725830024 660 112 L 660 152 C 660 158.6274169976 654.6274169976 164 648 164 L 492 164 C 485.3725830024 164 480 158.6274169976 480 152 L 480 112 C 480 105.3725830024 485.3725830024 100 492 100 Z" fill="#FFFFFF" filter="url(#Orders_filter_0)" />
+<path d=" M 492 100 L 648 100 C 654.6274169976 100 660 105.3725830024 660 112 L 660 152 C 660 158.6274169976 654.6274169976 164 648 164 L 492 164 C 485.3725830024 164 480 158.6274169976 480 152 L 480 112 C 480 105.3725830024 485.3725830024 100 492 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Orders_filter_1)" />
+<text x="570" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">OrderService</text></g></g>
+<g id="Validation" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Validation_filter_0" filterUnits="userSpaceOnUse" x="678" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Validation_filter_1" filterUnits="userSpaceOnUse" x="694" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 712 100 L 868 100 C 874.6274169976 100 880 105.3725830024 880 112 L 880 152 C 880 158.6274169976 874.6274169976 164 868 164 L 712 164 C 705.3725830024 164 700 158.6274169976 700 152 L 700 112 C 700 105.3725830024 705.3725830024 100 712 100 Z" fill="#FFFFFF" filter="url(#Validation_filter_0)" />
+<path d=" M 712 100 L 868 100 C 874.6274169976 100 880 105.3725830024 880 112 L 880 152 C 880 158.6274169976 874.6274169976 164 868 164 L 712 164 C 705.3725830024 164 700 158.6274169976 700 152 L 700 112 C 700 105.3725830024 705.3725830024 100 712 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Validation_filter_1)" />
+<text x="790" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">validateCheckout</text></g></g>
+<g id="Inventory" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Inventory_filter_0" filterUnits="userSpaceOnUse" x="898" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Inventory_filter_1" filterUnits="userSpaceOnUse" x="914" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 932 100 L 1088 100 C 1094.6274169976 100 1100 105.3725830024 1100 112 L 1100 152 C 1100 158.6274169976 1094.6274169976 164 1088 164 L 932 164 C 925.3725830024 164 920 158.6274169976 920 152 L 920 112 C 920 105.3725830024 925.3725830024 100 932 100 Z" fill="#FFFFFF" filter="url(#Inventory_filter_0)" />
+<path d=" M 932 100 L 1088 100 C 1094.6274169976 100 1100 105.3725830024 1100 112 L 1100 152 C 1100 158.6274169976 1094.6274169976 164 1088 164 L 932 164 C 925.3725830024 164 920 158.6274169976 920 152 L 920 112 C 920 105.3725830024 925.3725830024 100 932 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Inventory_filter_1)" />
+<text x="1010" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">InventoryService</text></g></g>
+<g id="Risk" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Risk_filter_0" filterUnits="userSpaceOnUse" x="1118" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Risk_filter_1" filterUnits="userSpaceOnUse" x="1134" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1152 100 L 1308 100 C 1314.6274169976 100 1320 105.3725830024 1320 112 L 1320 152 C 1320 158.6274169976 1314.6274169976 164 1308 164 L 1152 164 C 1145.3725830024 164 1140 158.6274169976 1140 152 L 1140 112 C 1140 105.3725830024 1145.3725830024 100 1152 100 Z" fill="#FFFFFF" filter="url(#Risk_filter_0)" />
+<path d=" M 1152 100 L 1308 100 C 1314.6274169976 100 1320 105.3725830024 1320 112 L 1320 152 C 1320 158.6274169976 1314.6274169976 164 1308 164 L 1152 164 C 1145.3725830024 164 1140 158.6274169976 1140 152 L 1140 112 C 1140 105.3725830024 1145.3725830024 100 1152 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Risk_filter_1)" />
+<text x="1230" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">RiskService</text></g></g>
+<g id="Repo" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Repo_filter_0" filterUnits="userSpaceOnUse" x="1338" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Repo_filter_1" filterUnits="userSpaceOnUse" x="1354" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1372 100 L 1528 100 C 1534.6274169976 100 1540 105.3725830024 1540 112 L 1540 152 C 1540 158.6274169976 1534.6274169976 164 1528 164 L 1372 164 C 1365.3725830024 164 1360 158.6274169976 1360 152 L 1360 112 C 1360 105.3725830024 1365.3725830024 100 1372 100 Z" fill="#FFFFFF" filter="url(#Repo_filter_0)" />
+<path d=" M 1372 100 L 1528 100 C 1534.6274169976 100 1540 105.3725830024 1540 112 L 1540 152 C 1540 158.6274169976 1534.6274169976 164 1528 164 L 1372 164 C 1365.3725830024 164 1360 158.6274169976 1360 152 L 1360 112 C 1360 105.3725830024 1365.3725830024 100 1372 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Repo_filter_1)" />
+<text x="1450" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">OrderRepository</text></g></g>
+<g id="Payments" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Payments_filter_0" filterUnits="userSpaceOnUse" x="1558" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Payments_filter_1" filterUnits="userSpaceOnUse" x="1574" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1592 100 L 1748 100 C 1754.6274169976 100 1760 105.3725830024 1760 112 L 1760 152 C 1760 158.6274169976 1754.6274169976 164 1748 164 L 1592 164 C 1585.3725830024 164 1580 158.6274169976 1580 152 L 1580 112 C 1580 105.3725830024 1585.3725830024 100 1592 100 Z" fill="#FFFFFF" filter="url(#Payments_filter_0)" />
+<path d=" M 1592 100 L 1748 100 C 1754.6274169976 100 1760 105.3725830024 1760 112 L 1760 152 C 1760 158.6274169976 1754.6274169976 164 1748 164 L 1592 164 C 1585.3725830024 164 1580 158.6274169976 1580 152 L 1580 112 C 1580 105.3725830024 1585.3725830024 100 1592 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Payments_filter_1)" />
+<text x="1670" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">TidewaterPayClient</text></g></g>
+<g id="Queue" class="sequence-actor" opacity="1"><g><defs>
+<filter id="Queue_filter_0" filterUnits="userSpaceOnUse" x="1778" y="78" width="224" height="108">
+  <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0, 0, 0, 0.06)" />
+</filter>
+<filter id="Queue_filter_1" filterUnits="userSpaceOnUse" x="1794" y="94" width="192" height="76">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1812 100 L 1968 100 C 1974.6274169976 100 1980 105.3725830024 1980 112 L 1980 152 C 1980 158.6274169976 1974.6274169976 164 1968 164 L 1812 164 C 1805.3725830024 164 1800 158.6274169976 1800 152 L 1800 112 C 1800 105.3725830024 1805.3725830024 100 1812 100 Z" fill="#FFFFFF" filter="url(#Queue_filter_0)" />
+<path d=" M 1812 100 L 1968 100 C 1974.6274169976 100 1980 105.3725830024 1980 112 L 1980 152 C 1980 158.6274169976 1974.6274169976 164 1968 164 L 1812 164 C 1805.3725830024 164 1800 158.6274169976 1800 152 L 1800 112 C 1800 105.3725830024 1805.3725830024 100 1812 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#Queue_filter_1)" />
+<text x="1890" y="132" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">RabbitQueue</text></g></g>
+<g id="msg_0" class="sequence-message" opacity="1"><g><path d=" M 130 218 L 350 218" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 350 218 L 342.79224905678063 221.47106991294046 L 342.79224905678063 214.52893008705954 Z" fill="#333333" />
+<rect x="180.198" y="185.6" width="119.604" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="240" y="206" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">POST /orders</text>
+<path d=" M 160 218 A 10 10 0 1 1 140 218 A 10 10 0 1 1 160 218" fill="#F4F7FA" />
+<path d=" M 158 218 A 8 8 0 1 1 142 218 A 8 8 0 1 1 158 218" fill="#333333" />
+<text x="150" y="218.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">1</text></g></g>
+<g id="msg_1" class="sequence-message" opacity="1"><g><path d=" M 350 298 L 570 298" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 570 298 L 562.7922490567806 301.4710699129405 L 562.7922490567806 294.5289300870595 Z" fill="#333333" />
+<rect x="375.943" y="265.6" width="168.114" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="460" y="286" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">placeOrder(input)</text>
+<path d=" M 380 298 A 10 10 0 1 1 360 298 A 10 10 0 1 1 380 298" fill="#F4F7FA" />
+<path d=" M 378 298 A 8 8 0 1 1 362 298 A 8 8 0 1 1 378 298" fill="#333333" />
+<text x="370" y="298.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">2</text></g></g>
+<g id="msg_2" class="sequence-message" opacity="1"><g><path d=" M 570 378 L 790 378" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 790 378 L 782.7922490567806 381.4710699129405 L 782.7922490567806 374.5289300870595 Z" fill="#333333" />
+<rect x="522.7369999999999" y="345.6" width="314.5260000000002" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="680" y="366" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">validateCheckout(order, customer)</text>
+<path d=" M 600 378 A 10 10 0 1 1 580 378 A 10 10 0 1 1 600 378" fill="#F4F7FA" />
+<path d=" M 598 378 A 8 8 0 1 1 582 378 A 8 8 0 1 1 598 378" fill="#333333" />
+<text x="590" y="378.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">3</text></g></g>
+<g id="msg_3" class="sequence-message" opacity="1"><g><path d=" M 790 458 L 1010 458" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1010 458 L 1002.7922490567806 461.4710699129405 L 1002.7922490567806 454.5289300870595 Z" fill="#333333" />
+<rect x="801.39" y="425.6" width="197.22000000000006" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="900" y="446" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">available(productId)</text>
+<path d=" M 820 458 A 10 10 0 1 1 800 458 A 10 10 0 1 1 820 458" fill="#F4F7FA" />
+<path d=" M 818 458 A 8 8 0 1 1 802 458 A 8 8 0 1 1 818 458" fill="#333333" />
+<text x="810" y="458.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">4</text></g></g>
+<g id="msg_4" class="sequence-message" opacity="1"><g><path d=" M 1010 538 L 790 538" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 790 538 L 797.2077509432194 534.5289300870595 L 797.2077509432194 541.4710699129405 Z" fill="#333333" />
+<rect x="869.745" y="505.6" width="60.510000000000005" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="900" y="526" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">stock</text>
+<path d=" M 1000 538 A 10 10 0 1 1 980 538 A 10 10 0 1 1 1000 538" fill="#F4F7FA" />
+<path d=" M 998 538 A 8 8 0 1 1 982 538 A 8 8 0 1 1 998 538" fill="#333333" />
+<text x="990" y="538.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">5</text></g></g>
+<g id="msg_5" class="sequence-message" opacity="1"><g><path d=" M 790 618 L 1230 618" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1230 618 L 1222.7922490567807 621.4710699129405 L 1222.7922490567807 614.5289300870595 Z" fill="#333333" />
+<rect x="901.247" y="585.6" width="217.50600000000009" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1010" y="606" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">assess(customer, order)</text>
+<path d=" M 820 618 A 10 10 0 1 1 800 618 A 10 10 0 1 1 820 618" fill="#F4F7FA" />
+<path d=" M 818 618 A 8 8 0 1 1 802 618 A 8 8 0 1 1 818 618" fill="#333333" />
+<text x="810" y="618.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">6</text></g></g>
+<g id="msg_6" class="sequence-message" opacity="1"><g><path d=" M 1230 698 L 790 698" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 790 698 L 797.2077509432194 694.5289300870595 L 797.2077509432194 701.4710699129405 Z" fill="#333333" />
+<rect x="915.3589999999999" y="665.6" width="189.28200000000004" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1010" y="686" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">ALLOW / REVIEW / DENY</text>
+<path d=" M 1220 698 A 10 10 0 1 1 1200 698 A 10 10 0 1 1 1220 698" fill="#F4F7FA" />
+<path d=" M 1218 698 A 8 8 0 1 1 1202 698 A 8 8 0 1 1 1218 698" fill="#333333" />
+<text x="1210" y="698.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">7</text></g></g>
+<g id="msg_7" class="sequence-message" opacity="1"><g><path d=" M 790 778 L 570 778" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 570 778 L 577.2077509432194 774.5289300870595 L 577.2077509432194 781.4710699129405 Z" fill="#333333" />
+<rect x="596.384" y="745.6" width="167.23199999999997" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="680" y="766" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">ValidationResult</text>
+<path d=" M 780 778 A 10 10 0 1 1 760 778 A 10 10 0 1 1 780 778" fill="#F4F7FA" />
+<path d=" M 778 778 A 8 8 0 1 1 762 778 A 8 8 0 1 1 778 778" fill="#333333" />
+<text x="770" y="778.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">8</text></g></g>
+<g id="msg_8" class="sequence-message" opacity="1"><g><path d=" M 570 858 L 1010 858" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1010 858 L 1002.7922490567806 861.4710699129405 L 1002.7922490567806 854.5289300870595 Z" fill="#333333" />
+<rect x="656.992" y="825.6" width="266.01600000000013" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="790" y="846" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">reserve(productId, quantity)</text>
+<path d=" M 600 858 A 10 10 0 1 1 580 858 A 10 10 0 1 1 600 858" fill="#F4F7FA" />
+<path d=" M 598 858 A 8 8 0 1 1 582 858 A 8 8 0 1 1 598 858" fill="#333333" />
+<text x="590" y="858.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">9</text></g></g>
+<g id="msg_9" class="sequence-message" opacity="1"><g><path d=" M 570 938 L 1670 938" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1670 938 L 1662.7922490567807 941.4710699129405 L 1662.7922490567807 934.5289300870595 Z" fill="#333333" />
+<rect x="991.843" y="905.6" width="256.31400000000014" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1120" y="926" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">charge(orderId, totalCents)</text>
+<path d=" M 600 938 A 10 10 0 1 1 580 938 A 10 10 0 1 1 600 938" fill="#F4F7FA" />
+<path d=" M 598 938 A 8 8 0 1 1 582 938 A 8 8 0 1 1 598 938" fill="#333333" />
+<text x="590" y="938.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">10</text></g></g>
+<g id="msg_10" class="sequence-message" opacity="1"><g><path d=" M 1670 1018 L 570 1018" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 570 1018 L 577.2077509432194 1014.5289300870595 L 577.2077509432194 1021.4710699129405 Z" fill="#333333" />
+<rect x="1033.297" y="985.6" width="173.406" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1120" y="1006" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">Payment (approved)</text>
+<path d=" M 1660 1018 A 10 10 0 1 1 1640 1018 A 10 10 0 1 1 1660 1018" fill="#F4F7FA" />
+<path d=" M 1658 1018 A 8 8 0 1 1 1642 1018 A 8 8 0 1 1 1658 1018" fill="#333333" />
+<text x="1650" y="1018.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">11</text></g></g>
+<g id="msg_11" class="sequence-message" opacity="1"><g><path d=" M 570 1098 L 1450 1098" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1450 1098 L 1442.7922490567807 1101.4710699129405 L 1442.7922490567807 1094.5289300870595 Z" fill="#333333" />
+<rect x="955.049" y="1065.6" width="109.90199999999999" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1010" y="1086" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">save(order)</text>
+<path d=" M 600 1098 A 10 10 0 1 1 580 1098 A 10 10 0 1 1 600 1098" fill="#F4F7FA" />
+<path d=" M 598 1098 A 8 8 0 1 1 582 1098 A 8 8 0 1 1 598 1098" fill="#333333" />
+<text x="590" y="1098.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">12</text></g></g>
+<g id="msg_12" class="sequence-message" opacity="1"><g><path d=" M 570 1178 L 1890 1178" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 1890 1178 L 1882.7922490567807 1181.4710699129405 L 1882.7922490567807 1174.5289300870595 Z" fill="#333333" />
+<rect x="1037.898" y="1145.6" width="384.20400000000035" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="1230" y="1166" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">publish(order.paid / order.payment_failed)</text>
+<path d=" M 600 1178 A 10 10 0 1 1 580 1178 A 10 10 0 1 1 600 1178" fill="#F4F7FA" />
+<path d=" M 598 1178 A 8 8 0 1 1 582 1178 A 8 8 0 1 1 598 1178" fill="#333333" />
+<text x="590" y="1178.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">13</text></g></g>
+<g id="msg_13" class="sequence-message" opacity="1"><g><path d=" M 570 1258 L 350 1258" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 350 1258 L 357.20775094321937 1254.5289300870595 L 357.20775094321937 1261.4710699129405 Z" fill="#333333" />
+<rect x="429.745" y="1225.6" width="60.510000000000005" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="460" y="1246" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">Order</text>
+<path d=" M 560 1258 A 10 10 0 1 1 540 1258 A 10 10 0 1 1 560 1258" fill="#F4F7FA" />
+<path d=" M 558 1258 A 8 8 0 1 1 542 1258 A 8 8 0 1 1 558 1258" fill="#333333" />
+<text x="550" y="1258.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">14</text></g></g>
+<g id="msg_14" class="sequence-message" opacity="1"><g><path d=" M 350 1338 L 130 1338" fill="none" stroke="#333333" stroke-width="1.5" />
+<path d=" M 130 1338 L 137.20775094321937 1334.5289300870595 L 137.20775094321937 1341.4710699129405 Z" fill="#333333" />
+<rect x="174.906" y="1305.6" width="130.188" height="22.4" rx="4" fill="rgba(244, 247, 250, 1)" />
+<text x="240" y="1326" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#333333">201 PAID / 422</text>
+<path d=" M 340 1338 A 10 10 0 1 1 320 1338 A 10 10 0 1 1 340 1338" fill="#F4F7FA" />
+<path d=" M 338 1338 A 8 8 0 1 1 322 1338 A 8 8 0 1 1 338 1338" fill="#333333" />
+<text x="330" y="1338.5" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="bold" font-size="12px" fill="rgba(244, 247, 250, 0.95)">15</text></g></g>
+<g id="main_title_0" class="diagram-title"><g><text x="1010" y="40" text-anchor="middle" dominant-baseline="hanging" font-family="Arial, -apple-system, system-ui, sans-serif" font-weight="600" font-size="20px" letter-spacing="-0.4" fill="#1C1917">POST /orders call chain</text></g></g></svg>

@@ -1,0 +1,29 @@
+flowchart
+title placeOrder control flow
+
+node start : placeOrder { shape: pill }
+node empty : order.lines empty? { shape: diamond }
+node stock : any line.quantity > available? { shape: diamond }
+node risk : RiskService.assess { shape: diamond }
+node rejected : status REJECTED, save, publish order.rejected
+node reserve : reserve stock, status RESERVED
+node charge : PaymentGateway.charge
+node approved : payment.approved? { shape: diamond }
+node paid : status PAID, save, publish order.paid
+node failed : status REJECTED, save, publish order.payment_failed
+node done : return order { shape: pill }
+
+start -> empty
+empty -> rejected : EMPTY_ORDER
+empty -> stock : no
+stock -> rejected : OUT_OF_STOCK
+stock -> risk : no
+risk -> rejected : DENY (RISK_DENIED) / REVIEW (NEEDS_REVIEW)
+risk -> reserve : ALLOW
+reserve -> charge
+charge -> approved
+approved -> paid : yes
+approved -> failed : no
+rejected -> done
+paid -> done
+failed -> done
