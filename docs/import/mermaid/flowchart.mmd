@@ -1,0 +1,17 @@
+%% Harbor checkout flow (fictional)
+flowchart LR
+    client([Customer]) --> api[Orders API]
+    api --> validate{Valid order?}
+    validate -->|no| reject[Return 422]
+    validate -->|yes| risk[Risk service]
+    risk -->|approved| stock[Inventory service]
+    risk -->|declined| reject
+    stock -->|reserved| pay[Payment gateway]
+    stock -->|out of stock| conflict[Return 409]
+    pay --> db[(Orders DB)]
+    pay --> events[[Order events queue]]
+    subgraph Backend
+        api
+        risk
+        stock
+    end

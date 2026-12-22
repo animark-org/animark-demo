@@ -1,0 +1,12 @@
+@startuml
+' EXPECTED: detected as PlantUML, sequence diagram. Import succeeds with 3 participants and 4 messages.
+' The word "stop" in message text must NOT turn this into an activity diagram. (The importer has no
+' activity-diagram support and no special rule for "stop"; the docs site migration guide says otherwise.)
+actor Customer
+participant "Orders API" as API
+participant "Payment gateway" as Pay
+Customer -> API : stop the order if payment fails
+API -> Pay : charge(total)
+Pay --> API : declined, stop retrying
+API --> Customer : 402 Payment Required (will stop here)
+@enduml

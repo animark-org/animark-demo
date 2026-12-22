@@ -1,0 +1,22 @@
+%% Place an order (fictional)
+sequenceDiagram
+    actor Customer
+    participant API as Orders API
+    participant Risk as Risk service
+    participant Inv as Inventory service
+    participant Pay as Payment gateway
+    participant DB as Orders DB
+    Customer->>API: POST /orders
+    API->>Risk: score(customer)
+    Risk-->>API: approved
+    API->>Inv: reserve(lines)
+    alt in stock
+        Inv-->>API: reserved
+        API->>Pay: charge(total)
+        Pay-->>API: approved
+        API->>DB: insert order
+        API-->>Customer: 201 Created
+    else out of stock
+        Inv-->>API: unavailable
+        API-->>Customer: 409 Conflict
+    end

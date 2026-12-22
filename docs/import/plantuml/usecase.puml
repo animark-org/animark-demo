@@ -1,0 +1,16 @@
+@startuml
+' Harbor use cases (fictional). The importer has no use-case diagram type: the rectangle makes
+' the sniffer pick the graph reader, and the result is a component diagram.
+left to right direction
+actor Customer
+actor "Warehouse clerk" as Clerk
+rectangle "Harbor orders" {
+  usecase "Place order" as UC1
+  usecase "Cancel order" as UC2
+  usecase "Ship order" as UC3
+}
+Customer --> UC1
+Customer --> UC2
+Clerk --> UC3
+UC1 ..> UC3 : triggers
+@enduml

@@ -1,0 +1,23 @@
+%% Harbor services (fictional)
+classDiagram
+    class OrderService {
+        +createOrder(input) Order
+        +cancelOrder(id) Order
+    }
+    class InventoryService {
+        +reserve(lines) bool
+        +release(lines) void
+    }
+    class RiskService {
+        +score(customer) int
+    }
+    class OrderRepository {
+        <<interface>>
+        +save(order) void
+        +find(id) Order
+    }
+    class SqlOrderRepository
+    OrderService --> InventoryService : uses
+    OrderService --> RiskService : uses
+    OrderService --> OrderRepository : persists via
+    OrderRepository <|.. SqlOrderRepository

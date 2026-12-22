@@ -1,0 +1,15 @@
+@startuml
+' Harbor deployment (fictional). node / database / queue / cloud keywords make this an architecture diagram.
+node "orders-api (3 replicas)" as API
+node "order-worker" as Worker
+database "Orders DB" as DB
+database "Cache" as Cache
+queue "Order events" as Queue
+cloud "Payment gateway" as Pay
+API --> DB : read / write
+API --> Cache : cache
+API --> Queue : publish
+Queue --> Worker : consume
+Worker --> DB : update
+API --> Pay : charge
+@enduml

@@ -1,0 +1,38 @@
+%% Harbor data model (fictional)
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ ORDER_LINE : contains
+    PRODUCT ||--o{ ORDER_LINE : "appears in"
+    PRODUCT ||--o| STOCK : has
+    ORDER ||--o{ PAYMENT : "paid by"
+    CUSTOMER {
+        string id PK
+        string email
+        int riskScore
+    }
+    ORDER {
+        string id PK
+        string customerId FK
+        string status
+    }
+    ORDER_LINE {
+        string id PK
+        string orderId FK
+        string productId FK
+        int quantity
+    }
+    PRODUCT {
+        string id PK
+        string sku
+        string name
+    }
+    STOCK {
+        string id PK
+        string productId FK
+        int available
+    }
+    PAYMENT {
+        string id PK
+        string orderId FK
+        int amountCents
+    }

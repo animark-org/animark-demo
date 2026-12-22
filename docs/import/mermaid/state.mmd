@@ -1,0 +1,9 @@
+%% Order lifecycle (fictional)
+stateDiagram-v2
+    [*] --> PENDING
+    PENDING --> PAID : payment approved
+    PENDING --> CANCELLED : customer cancels
+    PAID --> SHIPPED : warehouse ships
+    PAID --> CANCELLED : refund issued
+    SHIPPED --> [*]
+    CANCELLED --> [*]

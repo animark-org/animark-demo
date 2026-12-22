@@ -1,0 +1,14 @@
+%% EXPECTED: detected as Mermaid, flowchart. Import succeeds.
+%% The style, linkStyle, click and classDef/class lines are skipped (STYLE_IGNORED warning in Diagnostics);
+%% none of them may show up as extra nodes or stray text in the diagram. 4 nodes, 3 edges.
+flowchart TD
+    A[Place order] --> B{In stock?}
+    B -->|yes| C[Charge card]
+    B -->|no| D[Return 409]
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style D fill:#fdd
+    linkStyle 0 stroke:#ff3,stroke-width:3px
+    linkStyle 1,2 stroke:#999
+    classDef hot fill:#fbb
+    class D hot
+    click A "https://orders.harbor.example.com/docs" "Open the API docs"
