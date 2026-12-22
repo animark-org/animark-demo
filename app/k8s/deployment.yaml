@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: harbor-orders-api
+  labels:
+    app: harbor-orders-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: harbor-orders-api
+  template:
+    metadata:
+      labels:
+        app: harbor-orders-api
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/example/harbor-orders:latest
+          ports:
+            - containerPort: 8080
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: harbor-orders-db
+                  key: url
+            - name: REDIS_URL
+              value: redis://harbor-cache:6379
+            - name: AMQP_URL
+              value: amqp://harbor-queue:5672

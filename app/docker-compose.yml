@@ -1,0 +1,43 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgres://harbor@db:5432/harbor
+      REDIS_URL: redis://cache:6379
+      AMQP_URL: amqp://queue:5672
+      PAYMENT_GATEWAY_URL: https://sandbox.tidewater-pay.example
+    depends_on:
+      - db
+      - cache
+      - queue
+
+  worker:
+    build: .
+    command: ["node", "dist/worker.js"]
+    environment:
+      AMQP_URL: amqp://queue:5672
+      DATABASE_URL: postgres://harbor@db:5432/harbor
+    depends_on:
+      - queue
+      - db
+
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: harbor
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+  cache:
+    image: redis:7
+
+  queue:
+    image: rabbitmq:3-management
+    ports:
+      - "15672:15672"
+
+volumes:
+  dbdata:
