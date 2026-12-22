@@ -1,0 +1,25 @@
+c4
+title harbor-orders containers
+
+person customer : Customer { layer: 0 }
+boundary harbor "harbor-orders" {
+    container server : HTTP server { layer: 1, tech: node:http }
+    container orders : OrderService { layer: 2, tech: TypeScript }
+    container repo : CachedOrderRepository { layer: 3, tech: TypeScript }
+    container queue : RabbitQueue { layer: 3, tech: TypeScript }
+    container pay : TidewaterPayClient { layer: 3, tech: TypeScript }
+    database cache : RedisCache { layer: 4, tech: Redis }
+    database db : PostgresClient { layer: 4, tech: PostgreSQL }
+}
+system gateway : Tidewater Pay { layer: 4, external: true }
+system broker : RabbitMQ { layer: 4, external: true }
+
+customer -> server : orders { tech: HTTP }
+server -> orders : placeOrder / getOrder
+orders -> repo : save / find
+orders -> pay : charge
+orders -> queue : publish
+repo -> cache : cache-aside
+repo -> db : SQL { tech: SQL }
+pay -> gateway : POST /v1/charges { tech: HTTPS }
+queue -> broker : events { tech: AMQP }

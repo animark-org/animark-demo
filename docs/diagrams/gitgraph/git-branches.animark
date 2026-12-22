@@ -1,0 +1,24 @@
+gitgraph
+title animark-demo branches
+
+commit id: "3c1ad67 Add demo diagram, workflow and license"
+branch demo/add-cache
+checkout main
+commit id: "af89bea Bump github-action to v1.1.1"
+checkout demo/add-cache
+commit id: "c837eed Add a cache in front of the order database"
+merge main id: "988d2f5 Merge main into demo/add-cache"
+checkout main
+branch demo/sample-app
+commit id: "ec339d4 Scaffold harbor-orders app"
+commit id: "2d55154 Add infrastructure adapters"
+commit id: "9ac8c7a Add services plus HTTP server"
+commit id: "7f4361e Add deployment material"
+commit id: "ee33c53 Add project backlog"
+commit id: "4ae4a4f Document the sample app"
+checkout main
+merge demo/sample-app id: "b6e23bd Merge pull request #2"
+branch demo/import-samples
+commit id: "4dffb83 Add import samples"
+checkout main
+merge demo/import-samples id: "64bed70 Merge pull request #3"

@@ -1,0 +1,12 @@
+tracing
+title POST /orders trace (illustrative durations, not measured)
+trace 420ms
+span root(server)[POST /orders] [0ms, 420ms] { current: true }
+span place(OrderService)[placeOrder] [5ms, 410ms] parent: root
+span validate(checkoutValidation)[validateCheckout] [10ms, 40ms] parent: place
+span stock(InventoryService)[available] [12ms, 8ms] parent: validate
+span risk(RiskService)[assess] [30ms, 5ms] parent: validate
+span reserve(InventoryService)[reserve] [55ms, 10ms] parent: place
+span charge(TidewaterPayClient)[charge] [70ms, 280ms] parent: place { critical: true, tag: Illustrative }
+span save(CachedOrderRepository)[save] [355ms, 35ms] parent: place
+span publish(RabbitQueue)[publish] [395ms, 15ms] parent: place { style: dashed }

@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1129 630" width="1129" height="630"><rect width="100%" height="100%" fill="#FAF8F5"/><g id="edge_Customer_Order_0" class="er-edge" opacity="1"><g><path d=" M 821 467 L 723 467 L 719.7600000000001 466.64 L 717.24 465.56 L 715.4399999999999 463.76 L 714.36 461.24 L 714 458 L 714 241 L 713.6400000000001 237.76 L 712.56 235.24 L 710.76 233.44 L 708.24 232.36 L 705 232 L 680 232" fill="none" stroke="#8B8682" stroke-width="2" />
+<path d=" M 815 460 L 815 474 M 809 460 L 809 474" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 680 239 L 692 232 M 680 225 L 692 232" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 695 232 A 4.5 4.5 0 1 1 704 232 A 4.5 4.5 0 1 1 695 232 Z" fill="#FAF9F6" />
+<path d=" M 695 232 A 4.5 4.5 0 1 1 704 232 A 4.5 4.5 0 1 1 695 232 Z" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<rect x="682.53225" y="323.4" width="62.93550000000001" height="20.099999999999998" rx="4" fill="#F9F9F7" />
+<text x="714" y="341.5" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#746F6C">places</text></g></g>
+<g id="edge_Order_OrderLine_1" class="er-edge" opacity="1"><g><path d=" M 421 202 L 321.5 202 L 318.79999999999995 202.29999999999998 L 316.7 203.2 L 315.2 204.7 L 314.29999999999995 206.8 L 314 209.5 L 314 209.5 L 313.7 212.2 L 312.8 214.3 L 311.3 215.8 L 309.2 216.7 L 306.5 217 L 280 217" fill="none" stroke="#8B8682" stroke-width="2" />
+<path d=" M 415 195 L 415 209 M 409 195 L 409 209" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 280 224 L 292 217 M 280 210 L 292 217" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 295 217 A 4.5 4.5 0 1 1 304 217 A 4.5 4.5 0 1 1 295 217 Z" fill="#FAF9F6" />
+<path d=" M 295 217 A 4.5 4.5 0 1 1 304 217 A 4.5 4.5 0 1 1 295 217 Z" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<rect x="322.193" y="175.9" width="79.91400000000003" height="20.099999999999998" rx="4" fill="#F9F9F7" />
+<text x="362.15" y="194" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#746F6C">contains</text></g></g>
+<g id="edge_Product_OrderLine_2" class="er-edge" opacity="1"><g><path d=" M 421 444 L 407 444 L 403.76 443.64 L 401.24 442.56 L 399.44 440.76 L 398.36 438.24 L 398 435 L 398 256 L 397.64 252.76 L 396.56 250.24 L 394.76 248.44 L 392.24 247.35999999999999 L 389 247 L 280 247" fill="none" stroke="#8B8682" stroke-width="2" />
+<path d=" M 415 437 L 415 451 M 409 437 L 409 451" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 280 254 L 292 247 M 280 240 L 292 247" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 295 247 A 4.5 4.5 0 1 1 304 247 A 4.5 4.5 0 1 1 295 247 Z" fill="#FAF9F6" />
+<path d=" M 295 247 A 4.5 4.5 0 1 1 304 247 A 4.5 4.5 0 1 1 295 247 Z" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<rect x="392.983125" y="336.4" width="93.03375000000001" height="20.099999999999998" rx="4" fill="#F9F9F7" />
+<text x="439.5" y="354.5" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#746F6C">ordered_as</text></g></g>
+<g id="edge_Product_Stock_3" class="er-edge" opacity="1"><g><path d=" M 421 460 L 317 460 L 313.76 460.36 L 311.24 461.44 L 309.44 463.24 L 308.36 465.76 L 308 469 L 308 488 L 307.64 491.24 L 306.56 493.76 L 304.76 495.56 L 302.24 496.64 L 299 497 L 280 497" fill="none" stroke="#8B8682" stroke-width="2" />
+<path d=" M 415 453 L 415 467 M 409 453 L 409 467" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 286 504 L 286 490" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 289 497 A 4.5 4.5 0 1 1 298 497 A 4.5 4.5 0 1 1 289 497 Z" fill="#FAF9F6" />
+<path d=" M 289 497 A 4.5 4.5 0 1 1 298 497 A 4.5 4.5 0 1 1 289 497 Z" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<rect x="345.766125" y="433.9" width="37.46775" height="20.099999999999998" rx="4" fill="#F9F9F7" />
+<text x="364.5" y="452" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#746F6C">has</text></g></g>
+<g id="edge_Order_Payment_4" class="er-edge" opacity="1"><g><path d=" M 680 202 L 779.5 202 L 782.2 202.29999999999998 L 784.3 203.2 L 785.8 204.7 L 786.7 206.8 L 787 209.5 L 787 209.5 L 787.3000000000001 212.2 L 788.2 214.3 L 789.7 215.8 L 791.8 216.7 L 794.5 217 L 821 217" fill="none" stroke="#8B8682" stroke-width="2" />
+<path d=" M 686 209 L 686 195 M 692 209 L 692 195" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 821 210 L 809 217 M 821 224 L 809 217" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<path d=" M 797 217 A 4.5 4.5 0 1 1 806 217 A 4.5 4.5 0 1 1 797 217 Z" fill="#FAF9F6" />
+<path d=" M 797 217 A 4.5 4.5 0 1 1 806 217 A 4.5 4.5 0 1 1 797 217 Z" fill="none" stroke="#8B8682" stroke-width="1.75" />
+<rect x="699.717" y="175.9" width="67.56600000000002" height="20.099999999999998" rx="4" fill="#F9F9F7" />
+<text x="733.5" y="194" text-anchor="middle" dominant-baseline="text-after-edge" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#746F6C">paid_by</text></g></g>
+<g id="Customer" class="er-entity" opacity="1"><g><defs>
+<filter id="Customer_filter_0" filterUnits="userSpaceOnUse" x="794" y="353" width="304" height="264">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="Customer_filter_1" filterUnits="userSpaceOnUse" x="814" y="373" width="264" height="224">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="Customer_filter_2" filterUnits="userSpaceOnUse" x="805.5" y="364.5" width="281" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 831 380 L 1061 380 C 1066.522847498 380 1071 384.477152502 1071 390 L 1071 580 C 1071 585.522847498 1066.522847498 590 1061 590 L 831 590 C 825.477152502 590 821 585.522847498 821 580 L 821 390 C 821 384.477152502 825.477152502 380 831 380 Z" fill="#FFFFFF" filter="url(#Customer_filter_0)" />
+<path d=" M 831 380 L 1061 380 C 1066.522847498 380 1071 384.477152502 1071 390 L 1071 580 C 1071 585.522847498 1066.522847498 590 1061 590 L 831 590 C 825.477152502 590 821 585.522847498 821 580 L 821 390 C 821 384.477152502 825.477152502 380 831 380 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#Customer_filter_1)" />
+<path d=" M 831 380.75 L 1061 380.75 A 9.25 9.25 0 0 1 1070.25 390 L 1070.25 424.75 A 9.25 9.25 0 0 1 1061 434 L 831 434 A 9.25 9.25 0 0 1 821.75 424.75 L 821.75 390 A 9.25 9.25 0 0 1 831 380.75 Z" fill="#F5F3F0" filter="url(#Customer_filter_2)" />
+<path d=" M 821.75 424.75 L 1070.25 424.75 A 0 0 0 0 1 1070.25 424.75 L 1070.25 434 A 0 0 0 0 1 1070.25 434 L 821.75 434 A 0 0 0 0 1 821.75 434 L 821.75 424.75 A 0 0 0 0 1 821.75 424.75 Z" fill="#F5F3F0" />
+<text x="946" y="407" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">CUSTOMER</text>
+<line x1="821.75" y1="434" x2="1070.25" y2="434" stroke="#B0B0B4" stroke-width="1" />
+<text x="839" y="467" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="940.44" y="467" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 1032 457 L 1043 457 A 10 10 0 0 1 1053 467 L 1053 467 A 10 10 0 0 1 1043 477 L 1032 477 A 10 10 0 0 1 1022 467 L 1022 467 A 10 10 0 0 1 1032 457 Z" fill="#FEF3C7" />
+<path d=" M 1032 457 L 1043 457 A 10 10 0 0 1 1053 467 L 1053 467 A 10 10 0 0 1 1043 477 L 1032 477 A 10 10 0 0 1 1022 467 L 1022 467 A 10 10 0 0 1 1032 457 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="1037.5" y="467" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="839" y="497" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">email</text>
+<text x="940.44" y="497" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<text x="839" y="527" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">riskScore</text>
+<text x="940.44" y="527" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text>
+<text x="839" y="557" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">createdAt</text>
+<text x="940.44" y="557" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">datetime</text></g></g>
+<g id="Order" class="er-entity" opacity="1"><g><defs>
+<filter id="Order_filter_0" filterUnits="userSpaceOnUse" x="394" y="88" width="313" height="264">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="Order_filter_1" filterUnits="userSpaceOnUse" x="414" y="108" width="273" height="224">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="Order_filter_2" filterUnits="userSpaceOnUse" x="405.5" y="99.5" width="290" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 431 115 L 670 115 C 675.522847498 115 680 119.477152502 680 125 L 680 315 C 680 320.522847498 675.522847498 325 670 325 L 431 325 C 425.477152502 325 421 320.522847498 421 315 L 421 125 C 421 119.477152502 425.477152502 115 431 115 Z" fill="#FFFFFF" filter="url(#Order_filter_0)" />
+<path d=" M 431 115 L 670 115 C 675.522847498 115 680 119.477152502 680 125 L 680 315 C 680 320.522847498 675.522847498 325 670 325 L 431 325 C 425.477152502 325 421 320.522847498 421 315 L 421 125 C 421 119.477152502 425.477152502 115 431 115 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#Order_filter_1)" />
+<path d=" M 431 115.75 L 670 115.75 A 9.25 9.25 0 0 1 679.25 125 L 679.25 159.75 A 9.25 9.25 0 0 1 670 169 L 431 169 A 9.25 9.25 0 0 1 421.75 159.75 L 421.75 125 A 9.25 9.25 0 0 1 431 115.75 Z" fill="#F5F3F0" filter="url(#Order_filter_2)" />
+<path d=" M 421.75 159.75 L 679.25 159.75 A 0 0 0 0 1 679.25 159.75 L 679.25 169 A 0 0 0 0 1 679.25 169 L 421.75 169 A 0 0 0 0 1 421.75 169 L 421.75 159.75 A 0 0 0 0 1 421.75 159.75 Z" fill="#F5F3F0" />
+<text x="550.5" y="142" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">ORDER</text>
+<line x1="421.75" y1="169" x2="679.25" y2="169" stroke="#B0B0B4" stroke-width="1" />
+<text x="439" y="202" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="549.72" y="202" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 641 192 L 652 192 A 10 10 0 0 1 662 202 L 662 202 A 10 10 0 0 1 652 212 L 641 212 A 10 10 0 0 1 631 202 L 631 202 A 10 10 0 0 1 641 192 Z" fill="#FEF3C7" />
+<path d=" M 641 192 L 652 192 A 10 10 0 0 1 662 202 L 662 202 A 10 10 0 0 1 652 212 L 641 212 A 10 10 0 0 1 631 202 L 631 202 A 10 10 0 0 1 641 192 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="646.5" y="202" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="439" y="232" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">customerId</text>
+<text x="549.72" y="232" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 641 222 L 652 222 A 10 10 0 0 1 662 232 L 662 232 A 10 10 0 0 1 652 242 L 641 242 A 10 10 0 0 1 631 232 L 631 232 A 10 10 0 0 1 641 222 Z" fill="#F5F4F0" />
+<path d=" M 641 222 L 652 222 A 10 10 0 0 1 662 232 L 662 232 A 10 10 0 0 1 652 242 L 641 242 A 10 10 0 0 1 631 232 L 631 232 A 10 10 0 0 1 641 222 Z" fill="none" stroke="#D4D2C9" stroke-width="1" />
+<text x="646.5" y="232" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#1D1D1F">FK</text>
+<text x="439" y="262" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">status</text>
+<text x="549.72" y="262" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<text x="439" y="292" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">createdAt</text>
+<text x="549.72" y="292" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">datetime</text></g></g>
+<g id="OrderLine" class="er-entity" opacity="1"><g><defs>
+<filter id="OrderLine_filter_0" filterUnits="userSpaceOnUse" x="13" y="73" width="294" height="294">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="OrderLine_filter_1" filterUnits="userSpaceOnUse" x="33" y="93" width="254" height="254">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="OrderLine_filter_2" filterUnits="userSpaceOnUse" x="24.5" y="84.5" width="271" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 50 100 L 270 100 C 275.522847498 100 280 104.477152502 280 110 L 280 330 C 280 335.522847498 275.522847498 340 270 340 L 50 340 C 44.477152502 340 40 335.522847498 40 330 L 40 110 C 40 104.477152502 44.477152502 100 50 100 Z" fill="#FFFFFF" filter="url(#OrderLine_filter_0)" />
+<path d=" M 50 100 L 270 100 C 275.522847498 100 280 104.477152502 280 110 L 280 330 C 280 335.522847498 275.522847498 340 270 340 L 50 340 C 44.477152502 340 40 335.522847498 40 330 L 40 110 C 40 104.477152502 44.477152502 100 50 100 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#OrderLine_filter_1)" />
+<path d=" M 50 100.75 L 270 100.75 A 9.25 9.25 0 0 1 279.25 110 L 279.25 144.75 A 9.25 9.25 0 0 1 270 154 L 50 154 A 9.25 9.25 0 0 1 40.75 144.75 L 40.75 110 A 9.25 9.25 0 0 1 50 100.75 Z" fill="#F5F3F0" filter="url(#OrderLine_filter_2)" />
+<path d=" M 40.75 144.75 L 279.25 144.75 A 0 0 0 0 1 279.25 144.75 L 279.25 154 A 0 0 0 0 1 279.25 154 L 40.75 154 A 0 0 0 0 1 40.75 154 L 40.75 144.75 A 0 0 0 0 1 40.75 144.75 Z" fill="#F5F3F0" />
+<text x="160" y="127" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">ORDERLINE</text>
+<line x1="40.75" y1="154" x2="279.25" y2="154" stroke="#B0B0B4" stroke-width="1" />
+<text x="58" y="187" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="159.44" y="187" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 241 177 L 252 177 A 10 10 0 0 1 262 187 L 262 187 A 10 10 0 0 1 252 197 L 241 197 A 10 10 0 0 1 231 187 L 231 187 A 10 10 0 0 1 241 177 Z" fill="#FEF3C7" />
+<path d=" M 241 177 L 252 177 A 10 10 0 0 1 262 187 L 262 187 A 10 10 0 0 1 252 197 L 241 197 A 10 10 0 0 1 231 187 L 231 187 A 10 10 0 0 1 241 177 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="246.5" y="187" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="58" y="217" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">orderId</text>
+<text x="159.44" y="217" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 241 207 L 252 207 A 10 10 0 0 1 262 217 L 262 217 A 10 10 0 0 1 252 227 L 241 227 A 10 10 0 0 1 231 217 L 231 217 A 10 10 0 0 1 241 207 Z" fill="#F5F4F0" />
+<path d=" M 241 207 L 252 207 A 10 10 0 0 1 262 217 L 262 217 A 10 10 0 0 1 252 227 L 241 227 A 10 10 0 0 1 231 217 L 231 217 A 10 10 0 0 1 241 207 Z" fill="none" stroke="#D4D2C9" stroke-width="1" />
+<text x="246.5" y="217" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#1D1D1F">FK</text>
+<text x="58" y="247" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">productId</text>
+<text x="159.44" y="247" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 241 237 L 252 237 A 10 10 0 0 1 262 247 L 262 247 A 10 10 0 0 1 252 257 L 241 257 A 10 10 0 0 1 231 247 L 231 247 A 10 10 0 0 1 241 237 Z" fill="#F5F4F0" />
+<path d=" M 241 237 L 252 237 A 10 10 0 0 1 262 247 L 262 247 A 10 10 0 0 1 252 257 L 241 257 A 10 10 0 0 1 231 247 L 231 247 A 10 10 0 0 1 241 237 Z" fill="none" stroke="#D4D2C9" stroke-width="1" />
+<text x="246.5" y="247" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#1D1D1F">FK</text>
+<text x="58" y="277" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">quantity</text>
+<text x="159.44" y="277" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text>
+<text x="58" y="307" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">unitCents</text>
+<text x="159.44" y="307" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text></g></g>
+<g id="Product" class="er-entity" opacity="1"><g><defs>
+<filter id="Product_filter_0" filterUnits="userSpaceOnUse" x="394" y="338" width="297" height="264">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="Product_filter_1" filterUnits="userSpaceOnUse" x="414" y="358" width="257" height="224">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="Product_filter_2" filterUnits="userSpaceOnUse" x="405.5" y="349.5" width="274" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 431 365 L 654 365 C 659.522847498 365 664 369.477152502 664 375 L 664 565 C 664 570.522847498 659.522847498 575 654 575 L 431 575 C 425.477152502 575 421 570.522847498 421 565 L 421 375 C 421 369.477152502 425.477152502 365 431 365 Z" fill="#FFFFFF" filter="url(#Product_filter_0)" />
+<path d=" M 431 365 L 654 365 C 659.522847498 365 664 369.477152502 664 375 L 664 565 C 664 570.522847498 659.522847498 575 654 575 L 431 575 C 425.477152502 575 421 570.522847498 421 565 L 421 375 C 421 369.477152502 425.477152502 365 431 365 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#Product_filter_1)" />
+<path d=" M 431 365.75 L 654 365.75 A 9.25 9.25 0 0 1 663.25 375 L 663.25 409.75 A 9.25 9.25 0 0 1 654 419 L 431 419 A 9.25 9.25 0 0 1 421.75 409.75 L 421.75 375 A 9.25 9.25 0 0 1 431 365.75 Z" fill="#F5F3F0" filter="url(#Product_filter_2)" />
+<path d=" M 421.75 409.75 L 663.25 409.75 A 0 0 0 0 1 663.25 409.75 L 663.25 419 A 0 0 0 0 1 663.25 419 L 421.75 419 A 0 0 0 0 1 421.75 419 L 421.75 409.75 A 0 0 0 0 1 421.75 409.75 Z" fill="#F5F3F0" />
+<text x="542.5" y="392" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">PRODUCT</text>
+<line x1="421.75" y1="419" x2="663.25" y2="419" stroke="#B0B0B4" stroke-width="1" />
+<text x="439" y="452" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="549.72" y="452" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 625 442 L 636 442 A 10 10 0 0 1 646 452 L 646 452 A 10 10 0 0 1 636 462 L 625 462 A 10 10 0 0 1 615 452 L 615 452 A 10 10 0 0 1 625 442 Z" fill="#FEF3C7" />
+<path d=" M 625 442 L 636 442 A 10 10 0 0 1 646 452 L 646 452 A 10 10 0 0 1 636 462 L 625 462 A 10 10 0 0 1 615 452 L 615 452 A 10 10 0 0 1 625 442 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="630.5" y="452" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="439" y="482" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">sku</text>
+<text x="549.72" y="482" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<text x="439" y="512" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">name</text>
+<text x="549.72" y="512" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<text x="439" y="542" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">priceCents</text>
+<text x="549.72" y="542" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text></g></g>
+<g id="Stock" class="er-entity" opacity="1"><g><defs>
+<filter id="Stock_filter_0" filterUnits="userSpaceOnUse" x="13" y="353" width="294" height="264">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="Stock_filter_1" filterUnits="userSpaceOnUse" x="33" y="373" width="254" height="224">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="Stock_filter_2" filterUnits="userSpaceOnUse" x="24.5" y="364.5" width="271" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 50 380 L 270 380 C 275.522847498 380 280 384.477152502 280 390 L 280 580 C 280 585.522847498 275.522847498 590 270 590 L 50 590 C 44.477152502 590 40 585.522847498 40 580 L 40 390 C 40 384.477152502 44.477152502 380 50 380 Z" fill="#FFFFFF" filter="url(#Stock_filter_0)" />
+<path d=" M 50 380 L 270 380 C 275.522847498 380 280 384.477152502 280 390 L 280 580 C 280 585.522847498 275.522847498 590 270 590 L 50 590 C 44.477152502 590 40 585.522847498 40 580 L 40 390 C 40 384.477152502 44.477152502 380 50 380 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#Stock_filter_1)" />
+<path d=" M 50 380.75 L 270 380.75 A 9.25 9.25 0 0 1 279.25 390 L 279.25 424.75 A 9.25 9.25 0 0 1 270 434 L 50 434 A 9.25 9.25 0 0 1 40.75 424.75 L 40.75 390 A 9.25 9.25 0 0 1 50 380.75 Z" fill="#F5F3F0" filter="url(#Stock_filter_2)" />
+<path d=" M 40.75 424.75 L 279.25 424.75 A 0 0 0 0 1 279.25 424.75 L 279.25 434 A 0 0 0 0 1 279.25 434 L 40.75 434 A 0 0 0 0 1 40.75 434 L 40.75 424.75 A 0 0 0 0 1 40.75 424.75 Z" fill="#F5F3F0" />
+<text x="160" y="407" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">STOCK</text>
+<line x1="40.75" y1="434" x2="279.25" y2="434" stroke="#B0B0B4" stroke-width="1" />
+<text x="58" y="467" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="159.44" y="467" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 241 457 L 252 457 A 10 10 0 0 1 262 467 L 262 467 A 10 10 0 0 1 252 477 L 241 477 A 10 10 0 0 1 231 467 L 231 467 A 10 10 0 0 1 241 457 Z" fill="#FEF3C7" />
+<path d=" M 241 457 L 252 457 A 10 10 0 0 1 262 467 L 262 467 A 10 10 0 0 1 252 477 L 241 477 A 10 10 0 0 1 231 467 L 231 467 A 10 10 0 0 1 241 457 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="246.5" y="467" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="58" y="497" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">productId</text>
+<text x="159.44" y="497" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 241 487 L 252 487 A 10 10 0 0 1 262 497 L 262 497 A 10 10 0 0 1 252 507 L 241 507 A 10 10 0 0 1 231 497 L 231 497 A 10 10 0 0 1 241 487 Z" fill="#F5F4F0" />
+<path d=" M 241 487 L 252 487 A 10 10 0 0 1 262 497 L 262 497 A 10 10 0 0 1 252 507 L 241 507 A 10 10 0 0 1 231 497 L 231 497 A 10 10 0 0 1 241 487 Z" fill="none" stroke="#D4D2C9" stroke-width="1" />
+<text x="246.5" y="497" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#1D1D1F">FK</text>
+<text x="58" y="527" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">available</text>
+<text x="159.44" y="527" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text>
+<text x="58" y="557" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">reserved</text>
+<text x="159.44" y="557" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text></g></g>
+<g id="Payment" class="er-entity" opacity="1"><g><defs>
+<filter id="Payment_filter_0" filterUnits="userSpaceOnUse" x="794" y="73" width="322" height="294">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15, 23, 42, 0.06)" />
+</filter>
+<filter id="Payment_filter_1" filterUnits="userSpaceOnUse" x="814" y="93" width="282" height="254">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="Payment_filter_2" filterUnits="userSpaceOnUse" x="805.5" y="84.5" width="299" height="85.75">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 831 100 L 1079 100 C 1084.522847498 100 1089 104.477152502 1089 110 L 1089 330 C 1089 335.522847498 1084.522847498 340 1079 340 L 831 340 C 825.477152502 340 821 335.522847498 821 330 L 821 110 C 821 104.477152502 825.477152502 100 831 100 Z" fill="#FFFFFF" filter="url(#Payment_filter_0)" />
+<path d=" M 831 100 L 1079 100 C 1084.522847498 100 1089 104.477152502 1089 110 L 1089 330 C 1089 335.522847498 1084.522847498 340 1079 340 L 831 340 C 825.477152502 340 821 335.522847498 821 330 L 821 110 C 821 104.477152502 825.477152502 100 831 100 Z" fill="none" stroke="#86868B" stroke-width="1.5" filter="url(#Payment_filter_1)" />
+<path d=" M 831 100.75 L 1079 100.75 A 9.25 9.25 0 0 1 1088.25 110 L 1088.25 144.75 A 9.25 9.25 0 0 1 1079 154 L 831 154 A 9.25 9.25 0 0 1 821.75 144.75 L 821.75 110 A 9.25 9.25 0 0 1 831 100.75 Z" fill="#F5F3F0" filter="url(#Payment_filter_2)" />
+<path d=" M 821.75 144.75 L 1088.25 144.75 A 0 0 0 0 1 1088.25 144.75 L 1088.25 154 A 0 0 0 0 1 1088.25 154 L 821.75 154 A 0 0 0 0 1 821.75 154 L 821.75 144.75 A 0 0 0 0 1 821.75 144.75 Z" fill="#F5F3F0" />
+<text x="955" y="127" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="18px" fill="#1C1917">PAYMENT</text>
+<line x1="821.75" y1="154" x2="1088.25" y2="154" stroke="#B0B0B4" stroke-width="1" />
+<text x="839" y="187" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">id</text>
+<text x="959" y="187" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 1050 177 L 1061 177 A 10 10 0 0 1 1071 187 L 1071 187 A 10 10 0 0 1 1061 197 L 1050 197 A 10 10 0 0 1 1040 187 L 1040 187 A 10 10 0 0 1 1050 177 Z" fill="#FEF3C7" />
+<path d=" M 1050 177 L 1061 177 A 10 10 0 0 1 1071 187 L 1071 187 A 10 10 0 0 1 1061 197 L 1050 197 A 10 10 0 0 1 1040 187 L 1040 187 A 10 10 0 0 1 1050 177 Z" fill="none" stroke="#FBBF24" stroke-width="1" />
+<text x="1055.5" y="187" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#78350F">PK</text>
+<text x="839" y="217" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="16px" fill="#1C1917">orderId</text>
+<text x="959" y="217" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">string</text>
+<path d=" M 1050 207 L 1061 207 A 10 10 0 0 1 1071 217 L 1071 217 A 10 10 0 0 1 1061 227 L 1050 227 A 10 10 0 0 1 1040 217 L 1040 217 A 10 10 0 0 1 1050 207 Z" fill="#F5F4F0" />
+<path d=" M 1050 207 L 1061 207 A 10 10 0 0 1 1071 217 L 1071 217 A 10 10 0 0 1 1061 227 L 1050 227 A 10 10 0 0 1 1040 217 L 1040 217 A 10 10 0 0 1 1050 207 Z" fill="none" stroke="#D4D2C9" stroke-width="1" />
+<text x="1055.5" y="217" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="700" font-size="12px" fill="#1D1D1F">FK</text>
+<text x="839" y="247" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">amountCents</text>
+<text x="959" y="247" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">int</text>
+<text x="839" y="277" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">approved</text>
+<text x="959" y="277" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">boolean</text>
+<text x="839" y="307" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="16px" fill="#1C1917">createdAt</text>
+<text x="959" y="307" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="14px" fill="#6E6E73">datetime</text></g></g>
+<g id="main_title_0" class="diagram-title"><g><text x="564.5" y="40" text-anchor="middle" dominant-baseline="hanging" font-family="Arial, -apple-system, system-ui, sans-serif" font-weight="600" font-size="20px" letter-spacing="-0.4" fill="#1C1917">harbor-orders data model</text></g></g></svg>

@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2176 718" width="2176" height="718"><rect width="100%" height="100%" fill="#FAF8F5"/><g id="timeline_grid_0" class="gantt-grid" opacity="1"><g><path d=" M 0 100 L 2176 100 L 2176 158 L 0 158 Z" fill="transparent" />
+<path d=" M 170 100 L 170 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 323.65 100 L 323.65 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 477.3 100 L 477.3 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 630.95 100 L 630.95 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 784.6 100 L 784.6 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 938.25 100 L 938.25 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1091.9 100 L 1091.9 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1245.55 100 L 1245.55 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1399.2 100 L 1399.2 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1552.85 100 L 1552.85 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1706.5 100 L 1706.5 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1860.1499999999999 100 L 1860.1499999999999 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 1969.8999999999999 100 L 1969.8999999999999 678" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<path d=" M 0 158 L 2176 158" fill="none" stroke="#EDEAE6" stroke-width="1" />
+<text x="176" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W45 · 11-02</text>
+<text x="329.65" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W46 · 11-09</text>
+<text x="483.3" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W47 · 11-16</text>
+<text x="636.95" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W48 · 11-23</text>
+<text x="790.6" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W49 · 11-30</text>
+<text x="944.25" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W50 · 12-07</text>
+<text x="1097.9" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W51 · 12-14</text>
+<text x="1251.55" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W52 · 12-21</text>
+<text x="1405.2" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W53 · 12-28</text>
+<text x="1558.85" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W1 · 01-04</text>
+<text x="1712.5" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W2 · 01-11</text>
+<text x="1866.1499999999999" y="114" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">W3 · 01-18</text>
+<text x="180.975" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">2</text>
+<text x="224.875" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">4</text>
+<text x="268.775" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">6</text>
+<text x="312.67499999999995" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">8</text>
+<text x="356.575" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">10</text>
+<text x="400.475" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">12</text>
+<text x="444.375" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">14</text>
+<text x="488.275" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">16</text>
+<text x="532.175" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">18</text>
+<text x="576.075" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">20</text>
+<text x="619.9749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">22</text>
+<text x="663.875" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">24</text>
+<text x="707.775" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">26</text>
+<text x="751.675" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">28</text>
+<text x="795.5749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">30</text>
+<text x="839.475" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">2</text>
+<text x="883.375" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">4</text>
+<text x="927.275" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">6</text>
+<text x="971.175" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">8</text>
+<text x="1015.0749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">10</text>
+<text x="1058.975" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">12</text>
+<text x="1102.875" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">14</text>
+<text x="1146.775" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">16</text>
+<text x="1190.675" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">18</text>
+<text x="1234.575" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">20</text>
+<text x="1278.475" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">22</text>
+<text x="1322.375" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">24</text>
+<text x="1366.2749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">26</text>
+<text x="1410.175" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">28</text>
+<text x="1454.075" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">30</text>
+<text x="1497.975" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">1</text>
+<text x="1541.875" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">3</text>
+<text x="1585.7749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">5</text>
+<text x="1629.675" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">7</text>
+<text x="1673.575" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">9</text>
+<text x="1717.475" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" fill="#1C1917">11</text>
+<text x="1761.375" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">13</text>
+<text x="1805.2749999999999" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">15</text>
+<text x="1849.175" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">17</text>
+<text x="1893.075" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">19</text>
+<text x="1936.975" y="143" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="400" font-size="12px" fill="#78716C">21</text></g></g>
+<g id="section_0" class="gantt-section" opacity="1"><g><path d=" M 170 158 L 2176 158 L 2176 358 L 170 358 Z" fill="transparent" />
+<path d=" M 0 358 L 2176 358" fill="none" stroke="#E2E8F0" stroke-width="1" /></g></g>
+<g id="section_1" class="gantt-section" opacity="1"><g><path d=" M 170 358 L 2176 358 L 2176 478 L 170 478 Z" fill="rgba(28, 25, 23, 0.025)" />
+<path d=" M 0 478 L 2176 478" fill="none" stroke="#E2E8F0" stroke-width="1" /></g></g>
+<g id="section_2" class="gantt-section" opacity="1"><g><path d=" M 170 478 L 2176 478 L 2176 678 L 170 678 Z" fill="transparent" />
+<path d=" M 0 678 L 2176 678" fill="none" stroke="#E2E8F0" stroke-width="1" /></g></g>
+<g id="dep_t7_t8" class="gantt-dep" opacity="1"><g><path d=" M 1311.4 532 L 1319.4 532 L 1319.4 552 L 1301.3999999999999 552 L 1301.3999999999999 572 L 1305.3999999999999 572" fill="none" stroke="#A8A29E" stroke-width="1" />
+<path d=" M 1311.3999999999999 572 L 1305.3999999999999 568.5 L 1305.3999999999999 575.5 Z" fill="#A8A29E" /></g></g>
+<g id="dep_t8_t9" class="gantt-dep" opacity="1"><g><path d=" M 1421.1499999999999 572 L 1429.1499999999999 572 L 1429.1499999999999 592 L 1411.1499999999999 592 L 1411.1499999999999 612 L 1415.1499999999999 612" fill="none" stroke="#A8A29E" stroke-width="1" />
+<path d=" M 1421.1499999999999 612 L 1415.1499999999999 608.5 L 1415.1499999999999 615.5 Z" fill="#A8A29E" /></g></g>
+<g id="task_t1" class="gantt-task" opacity="1"><title>T1 Domain model and ports</title><g><defs>
+<filter id="task_t1_filter_0" filterUnits="userSpaceOnUse" x="143" y="171" width="163.75" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t1_filter_1" filterUnits="userSpaceOnUse" x="162" y="190" width="125.75" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t1_filter_2" filterUnits="userSpaceOnUse" x="141" y="169" width="167.75" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t1_filter_3" filterUnits="userSpaceOnUse" x="163" y="191" width="123.75" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 177 198 L 272.75 198 C 276.6159932486 198 279.75 201.1340067514 279.75 205 L 279.75 219 C 279.75 222.8659932486 276.6159932486 226 272.75 226 L 177 226 C 173.1340067514 226 170 222.8659932486 170 219 L 170 205 C 170 201.1340067514 173.1340067514 198 177 198 Z" fill="#CFCFCF" filter="url(#task_t1_filter_0)" />
+<path d=" M 177 198 L 272.75 198 C 276.6159932486 198 279.75 201.1340067514 279.75 205 L 279.75 219 C 279.75 222.8659932486 276.6159932486 226 272.75 226 L 177 226 C 173.1340067514 226 170 222.8659932486 170 219 L 170 205 C 170 201.1340067514 173.1340067514 198 177 198 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t1_filter_1)" />
+<path d=" M 177 198 L 272.75 198 C 276.6159932486 198 279.75 201.1340067514 279.75 205 L 279.75 219 C 279.75 222.8659932486 276.6159932486 226 272.75 226 L 177 226 C 173.1340067514 226 170 222.8659932486 170 219 L 170 205 C 170 201.1340067514 173.1340067514 198 177 198 Z" fill="transparent" filter="url(#task_t1_filter_2)" />
+<path d=" M 177 198 L 272.75 198 C 276.6159932486 198 279.75 201.1340067514 279.75 205 L 279.75 219 C 279.75 222.8659932486 276.6159932486 226 272.75 226 L 177 226 C 173.1340067514 226 170 222.8659932486 170 219 L 170 205 C 170 201.1340067514 173.1340067514 198 177 198 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t1_filter_3)" />
+<text x="289.75" y="212" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T1 Domain model and ports</text></g></g>
+<g id="task_t2" class="gantt-task" opacity="1"><title>T2 Postgres schema and Prisma setup</title><g><defs>
+<filter id="task_t2_filter_0" filterUnits="userSpaceOnUse" x="296.65" y="211" width="163.75" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t2_filter_1" filterUnits="userSpaceOnUse" x="315.65" y="230" width="125.75" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t2_filter_2" filterUnits="userSpaceOnUse" x="294.65" y="209" width="167.75" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t2_filter_3" filterUnits="userSpaceOnUse" x="316.65" y="231" width="123.75" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 330.65 238 L 426.4 238 C 430.26599324859995 238 433.4 241.1340067514 433.4 245 L 433.4 259 C 433.4 262.8659932486 430.26599324859995 266 426.4 266 L 330.65 266 C 326.7840067514 266 323.65 262.8659932486 323.65 259 L 323.65 245 C 323.65 241.1340067514 326.7840067514 238 330.65 238 Z" fill="#CFCFCF" filter="url(#task_t2_filter_0)" />
+<path d=" M 330.65 238 L 426.4 238 C 430.26599324859995 238 433.4 241.1340067514 433.4 245 L 433.4 259 C 433.4 262.8659932486 430.26599324859995 266 426.4 266 L 330.65 266 C 326.7840067514 266 323.65 262.8659932486 323.65 259 L 323.65 245 C 323.65 241.1340067514 326.7840067514 238 330.65 238 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t2_filter_1)" />
+<path d=" M 330.65 238 L 426.4 238 C 430.26599324859995 238 433.4 241.1340067514 433.4 245 L 433.4 259 C 433.4 262.8659932486 430.26599324859995 266 426.4 266 L 330.65 266 C 326.7840067514 266 323.65 262.8659932486 323.65 259 L 323.65 245 C 323.65 241.1340067514 326.7840067514 238 330.65 238 Z" fill="transparent" filter="url(#task_t2_filter_2)" />
+<path d=" M 330.65 238 L 426.4 238 C 430.26599324859995 238 433.4 241.1340067514 433.4 245 L 433.4 259 C 433.4 262.8659932486 430.26599324859995 266 426.4 266 L 330.65 266 C 326.7840067514 266 323.65 262.8659932486 323.65 259 L 323.65 245 C 323.65 241.1340067514 326.7840067514 238 330.65 238 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t2_filter_3)" />
+<text x="443.4" y="252" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T2 Postgres schema and Prisma setup</text></g></g>
+<g id="task_t3" class="gantt-task" opacity="1"><title>T3 Cache-aside order repository</title><g><defs>
+<filter id="task_t3_filter_0" filterUnits="userSpaceOnUse" x="450.3" y="251" width="163.74999999999994" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t3_filter_1" filterUnits="userSpaceOnUse" x="469.3" y="270" width="125.74999999999994" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t3_filter_2" filterUnits="userSpaceOnUse" x="448.3" y="249" width="167.74999999999994" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t3_filter_3" filterUnits="userSpaceOnUse" x="470.3" y="271" width="123.74999999999994" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 484.3 278 L 580.05 278 C 583.9159932486 278 587.05 281.1340067514 587.05 285 L 587.05 299 C 587.05 302.8659932486 583.9159932486 306 580.05 306 L 484.3 306 C 480.43400675140003 306 477.3 302.8659932486 477.3 299 L 477.3 285 C 477.3 281.1340067514 480.43400675140003 278 484.3 278 Z" fill="#CFCFCF" filter="url(#task_t3_filter_0)" />
+<path d=" M 484.3 278 L 580.05 278 C 583.9159932486 278 587.05 281.1340067514 587.05 285 L 587.05 299 C 587.05 302.8659932486 583.9159932486 306 580.05 306 L 484.3 306 C 480.43400675140003 306 477.3 302.8659932486 477.3 299 L 477.3 285 C 477.3 281.1340067514 480.43400675140003 278 484.3 278 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t3_filter_1)" />
+<path d=" M 484.3 278 L 580.05 278 C 583.9159932486 278 587.05 281.1340067514 587.05 285 L 587.05 299 C 587.05 302.8659932486 583.9159932486 306 580.05 306 L 484.3 306 C 480.43400675140003 306 477.3 302.8659932486 477.3 299 L 477.3 285 C 477.3 281.1340067514 480.43400675140003 278 484.3 278 Z" fill="transparent" filter="url(#task_t3_filter_2)" />
+<path d=" M 484.3 278 L 580.05 278 C 583.9159932486 278 587.05 281.1340067514 587.05 285 L 587.05 299 C 587.05 302.8659932486 583.9159932486 306 580.05 306 L 484.3 306 C 480.43400675140003 306 477.3 302.8659932486 477.3 299 L 477.3 285 C 477.3 281.1340067514 480.43400675140003 278 484.3 278 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t3_filter_3)" />
+<text x="597.05" y="292" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T3 Cache-aside order repository</text></g></g>
+<g id="task_t4" class="gantt-task" opacity="1"><title>T4 Payment gateway client</title><g><defs>
+<filter id="task_t4_filter_0" filterUnits="userSpaceOnUse" x="603.95" y="291" width="163.75" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t4_filter_1" filterUnits="userSpaceOnUse" x="622.95" y="310" width="125.75" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t4_filter_2" filterUnits="userSpaceOnUse" x="601.95" y="289" width="167.75" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t4_filter_3" filterUnits="userSpaceOnUse" x="623.95" y="311" width="123.75" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 637.95 318 L 733.7 318 C 737.5659932486001 318 740.7 321.1340067514 740.7 325 L 740.7 339 C 740.7 342.8659932486 737.5659932486001 346 733.7 346 L 637.95 346 C 634.0840067514 346 630.95 342.8659932486 630.95 339 L 630.95 325 C 630.95 321.1340067514 634.0840067514 318 637.95 318 Z" fill="#CFCFCF" filter="url(#task_t4_filter_0)" />
+<path d=" M 637.95 318 L 733.7 318 C 737.5659932486001 318 740.7 321.1340067514 740.7 325 L 740.7 339 C 740.7 342.8659932486 737.5659932486001 346 733.7 346 L 637.95 346 C 634.0840067514 346 630.95 342.8659932486 630.95 339 L 630.95 325 C 630.95 321.1340067514 634.0840067514 318 637.95 318 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t4_filter_1)" />
+<path d=" M 637.95 318 L 733.7 318 C 737.5659932486001 318 740.7 321.1340067514 740.7 325 L 740.7 339 C 740.7 342.8659932486 737.5659932486001 346 733.7 346 L 637.95 346 C 634.0840067514 346 630.95 342.8659932486 630.95 339 L 630.95 325 C 630.95 321.1340067514 634.0840067514 318 637.95 318 Z" fill="transparent" filter="url(#task_t4_filter_2)" />
+<path d=" M 637.95 318 L 733.7 318 C 737.5659932486001 318 740.7 321.1340067514 740.7 325 L 740.7 339 C 740.7 342.8659932486 737.5659932486001 346 733.7 346 L 637.95 346 C 634.0840067514 346 630.95 342.8659932486 630.95 339 L 630.95 325 C 630.95 321.1340067514 634.0840067514 318 637.95 318 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t4_filter_3)" />
+<text x="750.7" y="332" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T4 Payment gateway client</text></g></g>
+<g id="task_t5" class="gantt-task" opacity="1"><title>T5 Checkout validation rules</title><g><defs>
+<filter id="task_t5_filter_0" filterUnits="userSpaceOnUse" x="779.55" y="371" width="295.45000000000005" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t5_filter_1" filterUnits="userSpaceOnUse" x="798.55" y="390" width="257.45000000000005" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t5_filter_2" filterUnits="userSpaceOnUse" x="777.55" y="369" width="299.45000000000005" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t5_filter_3" filterUnits="userSpaceOnUse" x="799.55" y="391" width="255.45000000000005" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 813.55 398 L 1041 398 C 1044.8659932486 398 1048 401.1340067514 1048 405 L 1048 419 C 1048 422.8659932486 1044.8659932486 426 1041 426 L 813.55 426 C 809.6840067513999 426 806.55 422.8659932486 806.55 419 L 806.55 405 C 806.55 401.1340067514 809.6840067513999 398 813.55 398 Z" fill="#CFCFCF" filter="url(#task_t5_filter_0)" />
+<path d=" M 813.55 398 L 1041 398 C 1044.8659932486 398 1048 401.1340067514 1048 405 L 1048 419 C 1048 422.8659932486 1044.8659932486 426 1041 426 L 813.55 426 C 809.6840067513999 426 806.55 422.8659932486 806.55 419 L 806.55 405 C 806.55 401.1340067514 809.6840067513999 398 813.55 398 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t5_filter_1)" />
+<path d=" M 813.55 398 L 1041 398 C 1044.8659932486 398 1048 401.1340067514 1048 405 L 1048 419 C 1048 422.8659932486 1044.8659932486 426 1041 426 L 813.55 426 C 809.6840067513999 426 806.55 422.8659932486 806.55 419 L 806.55 405 C 806.55 401.1340067514 809.6840067513999 398 813.55 398 Z" fill="transparent" filter="url(#task_t5_filter_2)" />
+<path d=" M 813.55 398 L 1041 398 C 1044.8659932486 398 1048 401.1340067514 1048 405 L 1048 419 C 1048 422.8659932486 1044.8659932486 426 1041 426 L 813.55 426 C 809.6840067513999 426 806.55 422.8659932486 806.55 419 L 806.55 405 C 806.55 401.1340067514 809.6840067513999 398 813.55 398 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t5_filter_3)" />
+<text x="1058" y="412" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T5 Checkout validation rules</text></g></g>
+<g id="task_t6" class="gantt-task" opacity="1"><title>T6 Order events to the queue</title><g><defs>
+<filter id="task_t6_filter_0" filterUnits="userSpaceOnUse" x="911.25" y="411" width="317.4000000000001" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t6_filter_1" filterUnits="userSpaceOnUse" x="930.25" y="430" width="279.4000000000001" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t6_filter_2" filterUnits="userSpaceOnUse" x="909.25" y="409" width="321.4000000000001" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t6_filter_3" filterUnits="userSpaceOnUse" x="931.25" y="431" width="277.4000000000001" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 945.25 438 L 1194.65 438 C 1198.5159932486001 438 1201.65 441.1340067514 1201.65 445 L 1201.65 459 C 1201.65 462.8659932486 1198.5159932486001 466 1194.65 466 L 945.25 466 C 941.3840067514 466 938.25 462.8659932486 938.25 459 L 938.25 445 C 938.25 441.1340067514 941.3840067514 438 945.25 438 Z" fill="#CFCFCF" filter="url(#task_t6_filter_0)" />
+<path d=" M 945.25 438 L 1194.65 438 C 1198.5159932486001 438 1201.65 441.1340067514 1201.65 445 L 1201.65 459 C 1201.65 462.8659932486 1198.5159932486001 466 1194.65 466 L 945.25 466 C 941.3840067514 466 938.25 462.8659932486 938.25 459 L 938.25 445 C 938.25 441.1340067514 941.3840067514 438 945.25 438 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t6_filter_1)" />
+<path d=" M 945.25 438 L 1194.65 438 C 1198.5159932486001 438 1201.65 441.1340067514 1201.65 445 L 1201.65 459 C 1201.65 462.8659932486 1198.5159932486001 466 1194.65 466 L 945.25 466 C 941.3840067514 466 938.25 462.8659932486 938.25 459 L 938.25 445 C 938.25 441.1340067514 941.3840067514 438 945.25 438 Z" fill="transparent" filter="url(#task_t6_filter_2)" />
+<path d=" M 945.25 438 L 1194.65 438 C 1198.5159932486001 438 1201.65 441.1340067514 1201.65 445 L 1201.65 459 C 1201.65 462.8659932486 1198.5159932486001 466 1194.65 466 L 945.25 466 C 941.3840067514 466 938.25 462.8659932486 938.25 459 L 938.25 445 C 938.25 441.1340067514 941.3840067514 438 945.25 438 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t6_filter_3)" />
+<text x="1211.65" y="452" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T6 Order events to the queue</text></g></g>
+<g id="task_t7" class="gantt-task" opacity="1"><title>T7 Kubernetes manifests and deploy workflow</title><g><defs>
+<filter id="task_t7_filter_0" filterUnits="userSpaceOnUse" x="1064.9" y="491" width="273.5" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t7_filter_1" filterUnits="userSpaceOnUse" x="1083.9" y="510" width="235.5" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t7_filter_2" filterUnits="userSpaceOnUse" x="1062.9" y="489" width="277.5" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t7_filter_3" filterUnits="userSpaceOnUse" x="1084.9" y="511" width="233.5" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1098.9 518 L 1304.4 518 C 1308.2659932486001 518 1311.4 521.1340067514 1311.4 525 L 1311.4 539 C 1311.4 542.8659932486 1308.2659932486001 546 1304.4 546 L 1098.9 546 C 1095.0340067514 546 1091.9 542.8659932486 1091.9 539 L 1091.9 525 C 1091.9 521.1340067514 1095.0340067514 518 1098.9 518 Z" fill="#CFCFCF" filter="url(#task_t7_filter_0)" />
+<path d=" M 1098.9 518 L 1304.4 518 C 1308.2659932486001 518 1311.4 521.1340067514 1311.4 525 L 1311.4 539 C 1311.4 542.8659932486 1308.2659932486001 546 1304.4 546 L 1098.9 546 C 1095.0340067514 546 1091.9 542.8659932486 1091.9 539 L 1091.9 525 C 1091.9 521.1340067514 1095.0340067514 518 1098.9 518 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t7_filter_1)" />
+<path d=" M 1098.9 518 L 1304.4 518 C 1308.2659932486001 518 1311.4 521.1340067514 1311.4 525 L 1311.4 539 C 1311.4 542.8659932486 1308.2659932486001 546 1304.4 546 L 1098.9 546 C 1095.0340067514 546 1091.9 542.8659932486 1091.9 539 L 1091.9 525 C 1091.9 521.1340067514 1095.0340067514 518 1098.9 518 Z" fill="transparent" filter="url(#task_t7_filter_2)" />
+<path d=" M 1098.9 518 L 1304.4 518 C 1308.2659932486001 518 1311.4 521.1340067514 1311.4 525 L 1311.4 539 C 1311.4 542.8659932486 1308.2659932486001 546 1304.4 546 L 1098.9 546 C 1095.0340067514 546 1091.9 542.8659932486 1091.9 539 L 1091.9 525 C 1091.9 521.1340067514 1095.0340067514 518 1098.9 518 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t7_filter_3)" />
+<text x="1321.4" y="532" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T7 Kubernetes manifests and deploy workflow</text></g></g>
+<g id="task_t8" class="gantt-task" opacity="1"><title>T8 Refund flow (undated)</title><g><defs>
+<filter id="task_t8_filter_0" filterUnits="userSpaceOnUse" x="1284.3999999999999" y="531" width="163.75" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t8_filter_1" filterUnits="userSpaceOnUse" x="1303.3999999999999" y="550" width="125.75" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t8_filter_2" filterUnits="userSpaceOnUse" x="1282.3999999999999" y="529" width="167.75" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t8_filter_3" filterUnits="userSpaceOnUse" x="1304.3999999999999" y="551" width="123.75" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1318.3999999999999 558 L 1414.1499999999999 558 C 1418.0159932486 558 1421.1499999999999 561.1340067514 1421.1499999999999 565 L 1421.1499999999999 579 C 1421.1499999999999 582.8659932486 1418.0159932486 586 1414.1499999999999 586 L 1318.3999999999999 586 C 1314.5340067513998 586 1311.3999999999999 582.8659932486 1311.3999999999999 579 L 1311.3999999999999 565 C 1311.3999999999999 561.1340067514 1314.5340067513998 558 1318.3999999999999 558 Z" fill="#CFCFCF" filter="url(#task_t8_filter_0)" />
+<path d=" M 1318.3999999999999 558 L 1414.1499999999999 558 C 1418.0159932486 558 1421.1499999999999 561.1340067514 1421.1499999999999 565 L 1421.1499999999999 579 C 1421.1499999999999 582.8659932486 1418.0159932486 586 1414.1499999999999 586 L 1318.3999999999999 586 C 1314.5340067513998 586 1311.3999999999999 582.8659932486 1311.3999999999999 579 L 1311.3999999999999 565 C 1311.3999999999999 561.1340067514 1314.5340067513998 558 1318.3999999999999 558 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t8_filter_1)" />
+<path d=" M 1318.3999999999999 558 L 1414.1499999999999 558 C 1418.0159932486 558 1421.1499999999999 561.1340067514 1421.1499999999999 565 L 1421.1499999999999 579 C 1421.1499999999999 582.8659932486 1418.0159932486 586 1414.1499999999999 586 L 1318.3999999999999 586 C 1314.5340067513998 586 1311.3999999999999 582.8659932486 1311.3999999999999 579 L 1311.3999999999999 565 C 1311.3999999999999 561.1340067514 1314.5340067513998 558 1318.3999999999999 558 Z" fill="transparent" filter="url(#task_t8_filter_2)" />
+<path d=" M 1318.3999999999999 558 L 1414.1499999999999 558 C 1418.0159932486 558 1421.1499999999999 561.1340067514 1421.1499999999999 565 L 1421.1499999999999 579 C 1421.1499999999999 582.8659932486 1418.0159932486 586 1414.1499999999999 586 L 1318.3999999999999 586 C 1314.5340067513998 586 1311.3999999999999 582.8659932486 1311.3999999999999 579 L 1311.3999999999999 565 C 1311.3999999999999 561.1340067514 1314.5340067513998 558 1318.3999999999999 558 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t8_filter_3)" />
+<text x="1431.1499999999999" y="572" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T8 Refund flow (undated)</text></g></g>
+<g id="task_t9" class="gantt-task" opacity="1"><title>T9 Rate limiting on the public API (undated)</title><g><defs>
+<filter id="task_t9_filter_0" filterUnits="userSpaceOnUse" x="1394.1499999999999" y="571" width="163.75" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t9_filter_1" filterUnits="userSpaceOnUse" x="1413.1499999999999" y="590" width="125.75" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t9_filter_2" filterUnits="userSpaceOnUse" x="1392.1499999999999" y="569" width="167.75" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t9_filter_3" filterUnits="userSpaceOnUse" x="1414.1499999999999" y="591" width="123.75" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1428.1499999999999 598 L 1523.8999999999999 598 C 1527.7659932486 598 1530.8999999999999 601.1340067514 1530.8999999999999 605 L 1530.8999999999999 619 C 1530.8999999999999 622.8659932486 1527.7659932486 626 1523.8999999999999 626 L 1428.1499999999999 626 C 1424.2840067513998 626 1421.1499999999999 622.8659932486 1421.1499999999999 619 L 1421.1499999999999 605 C 1421.1499999999999 601.1340067514 1424.2840067513998 598 1428.1499999999999 598 Z" fill="#CFCFCF" filter="url(#task_t9_filter_0)" />
+<path d=" M 1428.1499999999999 598 L 1523.8999999999999 598 C 1527.7659932486 598 1530.8999999999999 601.1340067514 1530.8999999999999 605 L 1530.8999999999999 619 C 1530.8999999999999 622.8659932486 1527.7659932486 626 1523.8999999999999 626 L 1428.1499999999999 626 C 1424.2840067513998 626 1421.1499999999999 622.8659932486 1421.1499999999999 619 L 1421.1499999999999 605 C 1421.1499999999999 601.1340067514 1424.2840067513998 598 1428.1499999999999 598 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t9_filter_1)" />
+<path d=" M 1428.1499999999999 598 L 1523.8999999999999 598 C 1527.7659932486 598 1530.8999999999999 601.1340067514 1530.8999999999999 605 L 1530.8999999999999 619 C 1530.8999999999999 622.8659932486 1527.7659932486 626 1523.8999999999999 626 L 1428.1499999999999 626 C 1424.2840067513998 626 1421.1499999999999 622.8659932486 1421.1499999999999 619 L 1421.1499999999999 605 C 1421.1499999999999 601.1340067514 1424.2840067513998 598 1428.1499999999999 598 Z" fill="transparent" filter="url(#task_t9_filter_2)" />
+<path d=" M 1428.1499999999999 598 L 1523.8999999999999 598 C 1527.7659932486 598 1530.8999999999999 601.1340067514 1530.8999999999999 605 L 1530.8999999999999 619 C 1530.8999999999999 622.8659932486 1527.7659932486 626 1523.8999999999999 626 L 1428.1499999999999 626 C 1424.2840067513998 626 1421.1499999999999 622.8659932486 1421.1499999999999 619 L 1421.1499999999999 605 C 1421.1499999999999 601.1340067514 1424.2840067513998 598 1428.1499999999999 598 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t9_filter_3)" />
+<text x="1540.8999999999999" y="612" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T9 Rate limiting on the public API (undated)</text></g></g>
+<g id="task_t10" class="gantt-task" opacity="1"><title>T10 Load test and tuning</title><g><defs>
+<filter id="task_t10_filter_0" filterUnits="userSpaceOnUse" x="1679.5" y="611" width="317.4000000000001" height="82">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t10_filter_1" filterUnits="userSpaceOnUse" x="1698.5" y="630" width="279.4000000000001" height="44">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+<filter id="task_t10_filter_2" filterUnits="userSpaceOnUse" x="1677.5" y="609" width="321.4000000000001" height="86">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="rgba(15,23,42,0.06)" />
+</filter>
+<filter id="task_t10_filter_3" filterUnits="userSpaceOnUse" x="1699.5" y="631" width="277.4000000000001" height="42">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1713.5 638 L 1962.9 638 C 1966.7659932486001 638 1969.9 641.1340067514 1969.9 645 L 1969.9 659 C 1969.9 662.8659932486 1966.7659932486001 666 1962.9 666 L 1713.5 666 C 1709.6340067514 666 1706.5 662.8659932486 1706.5 659 L 1706.5 645 C 1706.5 641.1340067514 1709.6340067514 638 1713.5 638 Z" fill="#CFCFCF" filter="url(#task_t10_filter_0)" />
+<path d=" M 1713.5 638 L 1962.9 638 C 1966.7659932486001 638 1969.9 641.1340067514 1969.9 645 L 1969.9 659 C 1969.9 662.8659932486 1966.7659932486001 666 1962.9 666 L 1713.5 666 C 1709.6340067514 666 1706.5 662.8659932486 1706.5 659 L 1706.5 645 C 1706.5 641.1340067514 1709.6340067514 638 1713.5 638 Z" fill="none" stroke="transparent" stroke-width="2" filter="url(#task_t10_filter_1)" />
+<path d=" M 1713.5 638 L 1962.9 638 C 1966.7659932486001 638 1969.9 641.1340067514 1969.9 645 L 1969.9 659 C 1969.9 662.8659932486 1966.7659932486001 666 1962.9 666 L 1713.5 666 C 1709.6340067514 666 1706.5 662.8659932486 1706.5 659 L 1706.5 645 C 1706.5 641.1340067514 1709.6340067514 638 1713.5 638 Z" fill="transparent" filter="url(#task_t10_filter_2)" />
+<path d=" M 1713.5 638 L 1962.9 638 C 1966.7659932486001 638 1969.9 641.1340067514 1969.9 645 L 1969.9 659 C 1969.9 662.8659932486 1966.7659932486001 666 1962.9 666 L 1713.5 666 C 1709.6340067514 666 1706.5 662.8659932486 1706.5 659 L 1706.5 645 C 1706.5 641.1340067514 1709.6340067514 638 1713.5 638 Z" fill="none" stroke="#6D6662" stroke-width="1.5" filter="url(#task_t10_filter_3)" />
+<text x="1979.9" y="652" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="500" font-size="14px" fill="#1C1917">T10 Load test and tuning</text></g></g>
+<g data-sticky-left="1" id="gutter_corner" class="gantt-gutter-corner" opacity="1"><g><path d=" M 0 100 L 170 100 L 170 158 L 0 158 Z" fill="#F4F7FA" />
+<path d=" M 169.5 100 L 169.5 158" fill="none" stroke="#E4E0DA" stroke-width="1" /></g></g>
+<g data-sticky-left="1" id="gutter_0" class="gantt-gutter" opacity="1"><g><path d=" M 0 158 L 170 158 L 170 358 L 0 358 Z" fill="#F4F7FA" />
+<path d=" M 0 158 L 4 158 L 4 358 L 0 358 Z" fill="#86868B" />
+<path d=" M 169.5 158 L 169.5 358" fill="none" stroke="#E4E0DA" stroke-width="1" />
+<text x="20" y="258" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1D1D1F">Done</text></g></g>
+<g data-sticky-left="1" id="gutter_1" class="gantt-gutter" opacity="1"><g><path d=" M 0 358 L 170 358 L 170 478 L 0 478 Z" fill="#EFF1F4" />
+<path d=" M 0 358 L 4 358 L 4 478 L 0 478 Z" fill="#86868B" />
+<path d=" M 169.5 358 L 169.5 478" fill="none" stroke="#E4E0DA" stroke-width="1" />
+<text x="20" y="418" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1D1D1F">In progress</text></g></g>
+<g data-sticky-left="1" id="gutter_2" class="gantt-gutter" opacity="1"><g><path d=" M 0 478 L 170 478 L 170 678 L 0 678 Z" fill="#F4F7FA" />
+<path d=" M 0 478 L 4 478 L 4 678 L 0 678 Z" fill="#86868B" />
+<path d=" M 169.5 478 L 169.5 678" fill="none" stroke="#E4E0DA" stroke-width="1" />
+<text x="20" y="578" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1D1D1F">Planned</text></g></g>
+<g id="main_title_0" class="diagram-title"><g><text x="1088" y="40" text-anchor="middle" dominant-baseline="hanging" font-family="Arial, -apple-system, system-ui, sans-serif" font-weight="600" font-size="20px" letter-spacing="-0.4" fill="#1C1917">harbor-orders backlog (T8 and T9 undated: order and durations illustrative)</text></g></g></svg>

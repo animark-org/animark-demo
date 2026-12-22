@@ -1,0 +1,19 @@
+gantt
+title harbor-orders backlog (T8 and T9 undated: order and durations illustrative)
+
+box done : Done {
+    t1 : T1 Domain model and ports, 2026-11-02, 5d
+    t2 : T2 Postgres schema and Prisma setup, 2026-11-09, 5d
+    t3 : T3 Cache-aside order repository, 2026-11-16, 5d
+    t4 : T4 Payment gateway client, 2026-11-23, 5d
+}
+box progress : In progress {
+    t5 : T5 Checkout validation rules, 2026-12-01, 11d
+    t6 : T6 Order events to the queue, 2026-12-07, 12d
+}
+box planned : Planned {
+    t7 : T7 Kubernetes manifests and deploy workflow, 2026-12-14, 10d
+    t8 : T8 Refund flow (undated), after t7, 5d
+    t9 : T9 Rate limiting on the public API (undated), after t8, 5d
+    t10 : T10 Load test and tuning, 2027-01-11, 12d
+}

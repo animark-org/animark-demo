@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1335 1144" width="1335" height="1144"><rect width="100%" height="100%" fill="#FAF8F5"/><g id="grp_app" class="architecture-group" opacity="1"><g><defs>
+<filter id="grp_app_filter_0" filterUnits="userSpaceOnUse" x="41" y="61" width="887" height="854">
+  <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="transparent" />
+</filter>
+<filter id="grp_app_filter_1" filterUnits="userSpaceOnUse" x="58" y="78" width="853" height="820">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 96 100 L 873 100 A 16 16 0 0 1 889 116 L 889 860 A 16 16 0 0 1 873 876 L 96 876 A 16 16 0 0 1 80 860 L 80 116 A 16 16 0 0 1 96 100 Z" fill="#EFF1F4" filter="url(#grp_app_filter_0)" />
+<path d=" M 96 100 L 873 100 A 16 16 0 0 1 889 116 L 889 860 A 16 16 0 0 1 873 876 L 96 876 A 16 16 0 0 1 80 860 L 80 116 A 16 16 0 0 1 96 100 Z" fill="none" stroke="#898580" stroke-width="1" filter="url(#grp_app_filter_1)" />
+<path d=" M 104 109 L 245.24 109 A 12 12 0 0 1 257.24 121 L 257.24 121 A 12 12 0 0 1 245.24 133 L 104 133 A 12 12 0 0 1 92 121 L 92 121 A 12 12 0 0 1 104 109 Z" fill="#F1EEE9" />
+<path d=" M 103.66666666666667 125.33333333333333 C 101.86666666666666 125.33333333333333 100.66666666666667 124 100.66666666666667 122.4 C 100.66666666666667 120.86666666666667 101.86666666666666 119.66666666666667 103.4 119.66666666666667 C 103.93333333333334 117.73333333333333 105.6 116.53333333333333 107.53333333333333 116.53333333333333 C 109.86666666666667 116.53333333333333 111.66666666666667 118.26666666666667 111.8 120.53333333333333 C 113 120.86666666666667 113.66666666666667 121.86666666666667 113.66666666666667 123 C 113.66666666666667 124.33333333333333 112.66666666666667 125.33333333333333 111.33333333333333 125.33333333333333 Z" fill="none" stroke="#6E6863" stroke-width="1.3333333333333333" stroke-linecap="round" stroke-linejoin="round" />
+<text x="121" y="121" text-anchor="start" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="12px" letter-spacing="0.72" fill="#6E6863">HARBOR-ORDERS APP</text></g></g>
+<g id="edge_0" class="architecture-edge" opacity="1"><g><path d=" M 484.5 280 L 484.5 353" fill="none" stroke="#75716D" stroke-width="2.25" />
+<path d=" M 484.5 356 L 481.46281382617707 349.69321792468304 L 487.53718617382293 349.69321792468304 Z" fill="#75716D" />
+<path d=" M 360.5 308 L 608.5 308 A 6 6 0 0 1 614.5 314 L 614.5 322 A 6 6 0 0 1 608.5 328 L 360.5 328 A 6 6 0 0 1 354.5 322 L 354.5 314 A 6 6 0 0 1 360.5 308 Z" fill="#F9F8F6" />
+<text x="484.5" y="318" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">POST /orders, GET /orders/:id</text></g></g>
+<g id="edge_1" class="architecture-edge" opacity="1"><g><path d=" M 480 468 L 480 498 Q 480 508 470 508 L 239.5 508 Q 229.5 508 229.5 518 L 229.5 541" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 229.5 544 L 226.4628138261771 537.693217924683 L 232.5371861738229 537.693217924683 Z" fill="#75716D" />
+<path d=" M 319.25 498 L 390.25 498 A 6 6 0 0 1 396.25 504 L 396.25 512 A 6 6 0 0 1 390.25 518 L 319.25 518 A 6 6 0 0 1 313.25 512 L 313.25 504 A 6 6 0 0 1 319.25 498 Z" fill="#F9F8F6" />
+<text x="354.75" y="508" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">validate</text></g></g>
+<g id="edge_2" class="architecture-edge" opacity="1"><g><path d=" M 229.5 656 L 229.5 684 Q 229.5 694 239.5 694 L 474.5 694 Q 484.5 694 484.5 704 L 484.5 729" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 484.5 732 L 481.46281382617707 725.693217924683 L 487.53718617382293 725.693217924683 Z" fill="#75716D" />
+<path d=" M 334 684 L 380 684 A 6 6 0 0 1 386 690 L 386 698 A 6 6 0 0 1 380 704 L 334 704 A 6 6 0 0 1 328 698 L 328 690 A 6 6 0 0 1 334 684 Z" fill="#F9F8F6" />
+<text x="357" y="694" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">stock</text></g></g>
+<g id="edge_3" class="architecture-edge" opacity="1"><g><path d=" M 315.5 600 L 422.5 600" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 425.5 600 L 419.19321792468304 603.0371861738229 L 419.19321792468304 596.9628138261771 Z" fill="#75716D" />
+<path d=" M 343.5 590 L 397.5 590 A 6 6 0 0 1 403.5 596 L 403.5 604 A 6 6 0 0 1 397.5 610 L 343.5 610 A 6 6 0 0 1 337.5 604 L 337.5 596 A 6 6 0 0 1 343.5 590 Z" fill="#F9F8F6" />
+<text x="370.5" y="600" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">assess</text></g></g>
+<g id="edge_4" class="architecture-edge" opacity="1"><g><path d=" M 498 468 L 498 486 Q 498 496 508 496 L 729.5 496 Q 739.5 496 739.5 506 L 739.5 541" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 739.5 544 L 736.4628138261771 537.693217924683 L 742.5371861738229 537.693217924683 Z" fill="#75716D" />
+<path d=" M 570.75 486 L 666.75 486 A 6 6 0 0 1 672.75 492 L 672.75 500 A 6 6 0 0 1 666.75 506 L 570.75 506 A 6 6 0 0 1 564.75 500 L 564.75 492 A 6 6 0 0 1 570.75 486 Z" fill="#F9F8F6" />
+<text x="618.75" y="496" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">save / find</text></g></g>
+<g id="edge_5" class="architecture-edge" opacity="1"><g><path d=" M 575 412 L 682 412" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 685 412 L 678.693217924683 415.03718617382293 L 678.693217924683 408.96281382617707 Z" fill="#75716D" />
+<path d=" M 603 402 L 657 402 A 6 6 0 0 1 663 408 L 663 416 A 6 6 0 0 1 657 422 L 603 422 A 6 6 0 0 1 597 416 L 597 408 A 6 6 0 0 1 603 402 Z" fill="#F9F8F6" />
+<text x="630" y="412" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">charge</text></g></g>
+<g id="edge_6" class="architecture-edge" opacity="1"><g><path d=" M 403 412 L 287 412" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 284 412 L 290.30678207531696 408.96281382617707 L 290.30678207531696 415.03718617382293 Z" fill="#75716D" />
+<path d=" M 312 402 L 375 402 A 6 6 0 0 1 381 408 L 381 416 A 6 6 0 0 1 375 422 L 312 422 A 6 6 0 0 1 306 416 L 306 408 A 6 6 0 0 1 312 402 Z" fill="#F9F8F6" />
+<text x="343.5" y="412" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">publish</text></g></g>
+<g id="edge_7" class="architecture-edge" opacity="1"><g><path d=" M 730.5 656 L 730.5 755 Q 730.5 765 720.5 765 L 628.5 765 Q 618.5 765 618.5 775 L 618.5 899 Q 618.5 909 608.5 909 L 449.5 909 Q 439.5 909 439.5 919 L 439.5 949" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 439.5 952 L 436.46281382617707 945.693217924683 L 442.53718617382293 945.693217924683 Z" fill="#75716D" />
+<path d=" M 481 899 L 577 899 A 6 6 0 0 1 583 905 L 583 913 A 6 6 0 0 1 577 919 L 481 919 A 6 6 0 0 1 475 913 L 475 905 A 6 6 0 0 1 481 899 Z" fill="#F9F8F6" />
+<text x="529" y="909" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">cache-aside</text></g></g>
+<g id="edge_8" class="architecture-edge" opacity="1"><g><path d=" M 748.5 656 L 748.5 767 Q 748.5 777 738.5 777 L 677.5 777 Q 667.5 777 667.5 787 L 667.5 949" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 667.5 952 L 664.4628138261771 945.693217924683 L 670.5371861738229 945.693217924683 Z" fill="#75716D" />
+<path d=" M 653 854.5 L 682 854.5 A 6 6 0 0 1 688 860.5 L 688 868.5 A 6 6 0 0 1 682 874.5 L 653 874.5 A 6 6 0 0 1 647 868.5 L 647 860.5 A 6 6 0 0 1 653 854.5 Z" fill="#F9F8F6" />
+<text x="667.5" y="864.5" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">SQL</text></g></g>
+<g id="edge_9" class="architecture-edge" opacity="1"><g><path d=" M 857 412 L 971 412 Q 981 412 981 402 L 981 166 Q 981 156 991 156 L 1080 156" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 1083 156 L 1076.693217924683 159.0371861738229 L 1076.693217924683 152.9628138261771 Z" fill="#75716D" />
+<path d=" M 912 274 L 1050 274 A 6 6 0 0 1 1056 280 L 1056 288 A 6 6 0 0 1 1050 294 L 912 294 A 6 6 0 0 1 906 288 L 906 280 A 6 6 0 0 1 912 274 Z" fill="#F9F8F6" />
+<text x="981" y="284" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">POST /v1/charges</text></g></g>
+<g id="edge_10" class="architecture-edge" opacity="1"><g><path d=" M 198 468 L 198 510 Q 198 520 208 520 L 885.5 520 Q 895.5 520 895.5 530 L 895.5 949" fill="none" stroke="#75716D" stroke-width="1.75" />
+<path d=" M 895.5 952 L 892.4628138261771 945.693217924683 L 898.5371861738229 945.693217924683 Z" fill="#75716D" />
+<path d=" M 519.75 510 L 573.75 510 A 6 6 0 0 1 579.75 516 L 579.75 524 A 6 6 0 0 1 573.75 530 L 519.75 530 A 6 6 0 0 1 513.75 524 L 513.75 516 A 6 6 0 0 1 519.75 510 Z" fill="#F9F8F6" />
+<text x="546.75" y="520" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="500" font-size="14px" fill="#78716C">events</text></g></g>
+<g id="svc_server" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_server_filter_0" filterUnits="userSpaceOnUse" x="359.5" y="129" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_server_filter_1" filterUnits="userSpaceOnUse" x="376.5" y="146" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_server_filter_2" filterUnits="userSpaceOnUse" x="380.5" y="150" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 410.5 168 L 558.5 168 A 12 12 0 0 1 570.5 180 L 570.5 268 A 12 12 0 0 1 558.5 280 L 410.5 280 A 12 12 0 0 1 398.5 268 L 398.5 180 A 12 12 0 0 1 410.5 168 Z" fill="#FFFFFF" filter="url(#svc_server_filter_0)" />
+<path d=" M 410.5 168 L 558.5 168 A 12 12 0 0 1 570.5 180 L 570.5 268 A 12 12 0 0 1 558.5 280 L 410.5 280 A 12 12 0 0 1 398.5 268 L 398.5 180 A 12 12 0 0 1 410.5 168 Z" fill="#FFFFFF" filter="url(#svc_server_filter_1)" />
+<path d=" M 410.5 168 L 558.5 168 A 12 12 0 0 1 570.5 180 L 570.5 268 A 12 12 0 0 1 558.5 280 L 410.5 280 A 12 12 0 0 1 398.5 268 L 398.5 180 A 12 12 0 0 1 410.5 168 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_server_filter_2)" />
+<path d=" M 475.5 178 L 493.5 178 A 10 10 0 0 1 503.5 188 L 503.5 206 A 10 10 0 0 1 493.5 216 L 475.5 216 A 10 10 0 0 1 465.5 206 L 465.5 188 A 10 10 0 0 1 475.5 178 Z" fill="#EFEEED" />
+<path d=" M 478.5 188 L 490.5 188 A 2 2 0 0 1 492.5 190 L 492.5 193 A 2 2 0 0 1 490.5 195 L 478.5 195 A 2 2 0 0 1 476.5 193 L 476.5 190 A 2 2 0 0 1 478.5 188 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 478.5 199 L 490.5 199 A 2 2 0 0 1 492.5 201 L 492.5 204 A 2 2 0 0 1 490.5 206 L 478.5 206 A 2 2 0 0 1 476.5 204 L 476.5 201 A 2 2 0 0 1 478.5 199 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 481 191.5 A 1 1 0 1 1 479 191.5 A 1 1 0 1 1 481 191.5" fill="#6E6863" />
+<path d=" M 481 202.5 A 1 1 0 1 1 479 202.5 A 1 1 0 1 1 481 202.5" fill="#6E6863" />
+<path d=" M 483.5 191.5 L 489.5 191.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 483.5 202.5 L 489.5 202.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="484.5" y="248" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">HTTP server</text></g></g>
+<g id="svc_orders" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_orders_filter_0" filterUnits="userSpaceOnUse" x="364" y="317" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_orders_filter_1" filterUnits="userSpaceOnUse" x="381" y="334" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_orders_filter_2" filterUnits="userSpaceOnUse" x="385" y="338" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 415 356 L 563 356 A 12 12 0 0 1 575 368 L 575 456 A 12 12 0 0 1 563 468 L 415 468 A 12 12 0 0 1 403 456 L 403 368 A 12 12 0 0 1 415 356 Z" fill="#FFFFFF" filter="url(#svc_orders_filter_0)" />
+<path d=" M 415 356 L 563 356 A 12 12 0 0 1 575 368 L 575 456 A 12 12 0 0 1 563 468 L 415 468 A 12 12 0 0 1 403 456 L 403 368 A 12 12 0 0 1 415 356 Z" fill="#FFFFFF" filter="url(#svc_orders_filter_1)" />
+<path d=" M 415 356 L 563 356 A 12 12 0 0 1 575 368 L 575 456 A 12 12 0 0 1 563 468 L 415 468 A 12 12 0 0 1 403 456 L 403 368 A 12 12 0 0 1 415 356 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_orders_filter_2)" />
+<path d=" M 480 366 L 498 366 A 10 10 0 0 1 508 376 L 508 394 A 10 10 0 0 1 498 404 L 480 404 A 10 10 0 0 1 470 394 L 470 376 A 10 10 0 0 1 480 366 Z" fill="#EFEEED" />
+<path d=" M 483 376 L 495 376 A 2 2 0 0 1 497 378 L 497 381 A 2 2 0 0 1 495 383 L 483 383 A 2 2 0 0 1 481 381 L 481 378 A 2 2 0 0 1 483 376 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 483 387 L 495 387 A 2 2 0 0 1 497 389 L 497 392 A 2 2 0 0 1 495 394 L 483 394 A 2 2 0 0 1 481 392 L 481 389 A 2 2 0 0 1 483 387 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 485.5 379.5 A 1 1 0 1 1 483.5 379.5 A 1 1 0 1 1 485.5 379.5" fill="#6E6863" />
+<path d=" M 485.5 390.5 A 1 1 0 1 1 483.5 390.5 A 1 1 0 1 1 485.5 390.5" fill="#6E6863" />
+<path d=" M 488 379.5 L 494 379.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 488 390.5 L 494 390.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="489" y="436" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">OrderService</text></g></g>
+<g id="svc_validation" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_validation_filter_0" filterUnits="userSpaceOnUse" x="104.5" y="505" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_validation_filter_1" filterUnits="userSpaceOnUse" x="121.5" y="522" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_validation_filter_2" filterUnits="userSpaceOnUse" x="125.5" y="526" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 155.5 544 L 303.5 544 A 12 12 0 0 1 315.5 556 L 315.5 644 A 12 12 0 0 1 303.5 656 L 155.5 656 A 12 12 0 0 1 143.5 644 L 143.5 556 A 12 12 0 0 1 155.5 544 Z" fill="#FFFFFF" filter="url(#svc_validation_filter_0)" />
+<path d=" M 155.5 544 L 303.5 544 A 12 12 0 0 1 315.5 556 L 315.5 644 A 12 12 0 0 1 303.5 656 L 155.5 656 A 12 12 0 0 1 143.5 644 L 143.5 556 A 12 12 0 0 1 155.5 544 Z" fill="#FFFFFF" filter="url(#svc_validation_filter_1)" />
+<path d=" M 155.5 544 L 303.5 544 A 12 12 0 0 1 315.5 556 L 315.5 644 A 12 12 0 0 1 303.5 656 L 155.5 656 A 12 12 0 0 1 143.5 644 L 143.5 556 A 12 12 0 0 1 155.5 544 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_validation_filter_2)" />
+<path d=" M 220.5 554 L 238.5 554 A 10 10 0 0 1 248.5 564 L 248.5 582 A 10 10 0 0 1 238.5 592 L 220.5 592 A 10 10 0 0 1 210.5 582 L 210.5 564 A 10 10 0 0 1 220.5 554 Z" fill="#EFEEED" />
+<path d=" M 223.5 564 L 235.5 564 A 2 2 0 0 1 237.5 566 L 237.5 569 A 2 2 0 0 1 235.5 571 L 223.5 571 A 2 2 0 0 1 221.5 569 L 221.5 566 A 2 2 0 0 1 223.5 564 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 223.5 575 L 235.5 575 A 2 2 0 0 1 237.5 577 L 237.5 580 A 2 2 0 0 1 235.5 582 L 223.5 582 A 2 2 0 0 1 221.5 580 L 221.5 577 A 2 2 0 0 1 223.5 575 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 226 567.5 A 1 1 0 1 1 224 567.5 A 1 1 0 1 1 226 567.5" fill="#6E6863" />
+<path d=" M 226 578.5 A 1 1 0 1 1 224 578.5 A 1 1 0 1 1 226 578.5" fill="#6E6863" />
+<path d=" M 228.5 567.5 L 234.5 567.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 228.5 578.5 L 234.5 578.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="229.5" y="614" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">Checkout</text>
+<text x="229.5" y="634" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">validation</text></g></g>
+<g id="svc_inventory" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_inventory_filter_0" filterUnits="userSpaceOnUse" x="359.5" y="693" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_inventory_filter_1" filterUnits="userSpaceOnUse" x="376.5" y="710" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_inventory_filter_2" filterUnits="userSpaceOnUse" x="380.5" y="714" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 410.5 732 L 558.5 732 A 12 12 0 0 1 570.5 744 L 570.5 832 A 12 12 0 0 1 558.5 844 L 410.5 844 A 12 12 0 0 1 398.5 832 L 398.5 744 A 12 12 0 0 1 410.5 732 Z" fill="#FFFFFF" filter="url(#svc_inventory_filter_0)" />
+<path d=" M 410.5 732 L 558.5 732 A 12 12 0 0 1 570.5 744 L 570.5 832 A 12 12 0 0 1 558.5 844 L 410.5 844 A 12 12 0 0 1 398.5 832 L 398.5 744 A 12 12 0 0 1 410.5 732 Z" fill="#FFFFFF" filter="url(#svc_inventory_filter_1)" />
+<path d=" M 410.5 732 L 558.5 732 A 12 12 0 0 1 570.5 744 L 570.5 832 A 12 12 0 0 1 558.5 844 L 410.5 844 A 12 12 0 0 1 398.5 832 L 398.5 744 A 12 12 0 0 1 410.5 732 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_inventory_filter_2)" />
+<path d=" M 475.5 742 L 493.5 742 A 10 10 0 0 1 503.5 752 L 503.5 770 A 10 10 0 0 1 493.5 780 L 475.5 780 A 10 10 0 0 1 465.5 770 L 465.5 752 A 10 10 0 0 1 475.5 742 Z" fill="#EFEEED" />
+<path d=" M 478.5 752 L 490.5 752 A 2 2 0 0 1 492.5 754 L 492.5 757 A 2 2 0 0 1 490.5 759 L 478.5 759 A 2 2 0 0 1 476.5 757 L 476.5 754 A 2 2 0 0 1 478.5 752 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 478.5 763 L 490.5 763 A 2 2 0 0 1 492.5 765 L 492.5 768 A 2 2 0 0 1 490.5 770 L 478.5 770 A 2 2 0 0 1 476.5 768 L 476.5 765 A 2 2 0 0 1 478.5 763 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 481 755.5 A 1 1 0 1 1 479 755.5 A 1 1 0 1 1 481 755.5" fill="#6E6863" />
+<path d=" M 481 766.5 A 1 1 0 1 1 479 766.5 A 1 1 0 1 1 481 766.5" fill="#6E6863" />
+<path d=" M 483.5 755.5 L 489.5 755.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 483.5 766.5 L 489.5 766.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="484.5" y="812" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">InventoryService</text></g></g>
+<g id="svc_risk" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_risk_filter_0" filterUnits="userSpaceOnUse" x="386.5" y="505" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_risk_filter_1" filterUnits="userSpaceOnUse" x="403.5" y="522" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_risk_filter_2" filterUnits="userSpaceOnUse" x="407.5" y="526" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 437.5 544 L 585.5 544 A 12 12 0 0 1 597.5 556 L 597.5 644 A 12 12 0 0 1 585.5 656 L 437.5 656 A 12 12 0 0 1 425.5 644 L 425.5 556 A 12 12 0 0 1 437.5 544 Z" fill="#FFFFFF" filter="url(#svc_risk_filter_0)" />
+<path d=" M 437.5 544 L 585.5 544 A 12 12 0 0 1 597.5 556 L 597.5 644 A 12 12 0 0 1 585.5 656 L 437.5 656 A 12 12 0 0 1 425.5 644 L 425.5 556 A 12 12 0 0 1 437.5 544 Z" fill="#FFFFFF" filter="url(#svc_risk_filter_1)" />
+<path d=" M 437.5 544 L 585.5 544 A 12 12 0 0 1 597.5 556 L 597.5 644 A 12 12 0 0 1 585.5 656 L 437.5 656 A 12 12 0 0 1 425.5 644 L 425.5 556 A 12 12 0 0 1 437.5 544 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_risk_filter_2)" />
+<path d=" M 502.5 554 L 520.5 554 A 10 10 0 0 1 530.5 564 L 530.5 582 A 10 10 0 0 1 520.5 592 L 502.5 592 A 10 10 0 0 1 492.5 582 L 492.5 564 A 10 10 0 0 1 502.5 554 Z" fill="#EFEEED" />
+<path d=" M 505.5 564 L 517.5 564 A 2 2 0 0 1 519.5 566 L 519.5 569 A 2 2 0 0 1 517.5 571 L 505.5 571 A 2 2 0 0 1 503.5 569 L 503.5 566 A 2 2 0 0 1 505.5 564 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 505.5 575 L 517.5 575 A 2 2 0 0 1 519.5 577 L 519.5 580 A 2 2 0 0 1 517.5 582 L 505.5 582 A 2 2 0 0 1 503.5 580 L 503.5 577 A 2 2 0 0 1 505.5 575 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 508 567.5 A 1 1 0 1 1 506 567.5 A 1 1 0 1 1 508 567.5" fill="#6E6863" />
+<path d=" M 508 578.5 A 1 1 0 1 1 506 578.5 A 1 1 0 1 1 508 578.5" fill="#6E6863" />
+<path d=" M 510.5 567.5 L 516.5 567.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 510.5 578.5 L 516.5 578.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="511.5" y="624" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">RiskService</text></g></g>
+<g id="svc_repo" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_repo_filter_0" filterUnits="userSpaceOnUse" x="614.5" y="505" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_repo_filter_1" filterUnits="userSpaceOnUse" x="631.5" y="522" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_repo_filter_2" filterUnits="userSpaceOnUse" x="635.5" y="526" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 665.5 544 L 813.5 544 A 12 12 0 0 1 825.5 556 L 825.5 644 A 12 12 0 0 1 813.5 656 L 665.5 656 A 12 12 0 0 1 653.5 644 L 653.5 556 A 12 12 0 0 1 665.5 544 Z" fill="#FFFFFF" filter="url(#svc_repo_filter_0)" />
+<path d=" M 665.5 544 L 813.5 544 A 12 12 0 0 1 825.5 556 L 825.5 644 A 12 12 0 0 1 813.5 656 L 665.5 656 A 12 12 0 0 1 653.5 644 L 653.5 556 A 12 12 0 0 1 665.5 544 Z" fill="#FFFFFF" filter="url(#svc_repo_filter_1)" />
+<path d=" M 665.5 544 L 813.5 544 A 12 12 0 0 1 825.5 556 L 825.5 644 A 12 12 0 0 1 813.5 656 L 665.5 656 A 12 12 0 0 1 653.5 644 L 653.5 556 A 12 12 0 0 1 665.5 544 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_repo_filter_2)" />
+<path d=" M 730.5 554 L 748.5 554 A 10 10 0 0 1 758.5 564 L 758.5 582 A 10 10 0 0 1 748.5 592 L 730.5 592 A 10 10 0 0 1 720.5 582 L 720.5 564 A 10 10 0 0 1 730.5 554 Z" fill="#EFEEED" />
+<path d=" M 733.5 564 L 745.5 564 A 2 2 0 0 1 747.5 566 L 747.5 569 A 2 2 0 0 1 745.5 571 L 733.5 571 A 2 2 0 0 1 731.5 569 L 731.5 566 A 2 2 0 0 1 733.5 564 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 733.5 575 L 745.5 575 A 2 2 0 0 1 747.5 577 L 747.5 580 A 2 2 0 0 1 745.5 582 L 733.5 582 A 2 2 0 0 1 731.5 580 L 731.5 577 A 2 2 0 0 1 733.5 575 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 736 567.5 A 1 1 0 1 1 734 567.5 A 1 1 0 1 1 736 567.5" fill="#6E6863" />
+<path d=" M 736 578.5 A 1 1 0 1 1 734 578.5 A 1 1 0 1 1 736 578.5" fill="#6E6863" />
+<path d=" M 738.5 567.5 L 744.5 567.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 738.5 578.5 L 744.5 578.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="739.5" y="614" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">CachedOrderRepos</text>
+<text x="739.5" y="634" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">itory</text></g></g>
+<g id="svc_pay" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_pay_filter_0" filterUnits="userSpaceOnUse" x="646" y="317" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_pay_filter_1" filterUnits="userSpaceOnUse" x="663" y="334" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_pay_filter_2" filterUnits="userSpaceOnUse" x="667" y="338" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 697 356 L 845 356 A 12 12 0 0 1 857 368 L 857 456 A 12 12 0 0 1 845 468 L 697 468 A 12 12 0 0 1 685 456 L 685 368 A 12 12 0 0 1 697 356 Z" fill="#FFFFFF" filter="url(#svc_pay_filter_0)" />
+<path d=" M 697 356 L 845 356 A 12 12 0 0 1 857 368 L 857 456 A 12 12 0 0 1 845 468 L 697 468 A 12 12 0 0 1 685 456 L 685 368 A 12 12 0 0 1 697 356 Z" fill="#FFFFFF" filter="url(#svc_pay_filter_1)" />
+<path d=" M 697 356 L 845 356 A 12 12 0 0 1 857 368 L 857 456 A 12 12 0 0 1 845 468 L 697 468 A 12 12 0 0 1 685 456 L 685 368 A 12 12 0 0 1 697 356 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_pay_filter_2)" />
+<path d=" M 762 366 L 780 366 A 10 10 0 0 1 790 376 L 790 394 A 10 10 0 0 1 780 404 L 762 404 A 10 10 0 0 1 752 394 L 752 376 A 10 10 0 0 1 762 366 Z" fill="#EFEEED" />
+<path d=" M 765 376 L 777 376 A 2 2 0 0 1 779 378 L 779 381 A 2 2 0 0 1 777 383 L 765 383 A 2 2 0 0 1 763 381 L 763 378 A 2 2 0 0 1 765 376 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 765 387 L 777 387 A 2 2 0 0 1 779 389 L 779 392 A 2 2 0 0 1 777 394 L 765 394 A 2 2 0 0 1 763 392 L 763 389 A 2 2 0 0 1 765 387 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 767.5 379.5 A 1 1 0 1 1 765.5 379.5 A 1 1 0 1 1 767.5 379.5" fill="#6E6863" />
+<path d=" M 767.5 390.5 A 1 1 0 1 1 765.5 390.5 A 1 1 0 1 1 767.5 390.5" fill="#6E6863" />
+<path d=" M 770 379.5 L 776 379.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 770 390.5 L 776 390.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="771" y="426" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">Tidewater</text>
+<text x="771" y="446" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">PayClient</text></g></g>
+<g id="svc_queue" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_queue_filter_0" filterUnits="userSpaceOnUse" x="73" y="317" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_queue_filter_1" filterUnits="userSpaceOnUse" x="90" y="334" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_queue_filter_2" filterUnits="userSpaceOnUse" x="94" y="338" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 124 356 L 272 356 A 12 12 0 0 1 284 368 L 284 456 A 12 12 0 0 1 272 468 L 124 468 A 12 12 0 0 1 112 456 L 112 368 A 12 12 0 0 1 124 356 Z" fill="#FFFFFF" filter="url(#svc_queue_filter_0)" />
+<path d=" M 124 356 L 272 356 A 12 12 0 0 1 284 368 L 284 456 A 12 12 0 0 1 272 468 L 124 468 A 12 12 0 0 1 112 456 L 112 368 A 12 12 0 0 1 124 356 Z" fill="#FFFFFF" filter="url(#svc_queue_filter_1)" />
+<path d=" M 124 356 L 272 356 A 12 12 0 0 1 284 368 L 284 456 A 12 12 0 0 1 272 468 L 124 468 A 12 12 0 0 1 112 456 L 112 368 A 12 12 0 0 1 124 356 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_queue_filter_2)" />
+<path d=" M 189 366 L 207 366 A 10 10 0 0 1 217 376 L 217 394 A 10 10 0 0 1 207 404 L 189 404 A 10 10 0 0 1 179 394 L 179 376 A 10 10 0 0 1 189 366 Z" fill="#EFEEED" />
+<path d=" M 192 376 L 204 376 A 2 2 0 0 1 206 378 L 206 381 A 2 2 0 0 1 204 383 L 192 383 A 2 2 0 0 1 190 381 L 190 378 A 2 2 0 0 1 192 376 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 192 387 L 204 387 A 2 2 0 0 1 206 389 L 206 392 A 2 2 0 0 1 204 394 L 192 394 A 2 2 0 0 1 190 392 L 190 389 A 2 2 0 0 1 192 387 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 194.5 379.5 A 1 1 0 1 1 192.5 379.5 A 1 1 0 1 1 194.5 379.5" fill="#6E6863" />
+<path d=" M 194.5 390.5 A 1 1 0 1 1 192.5 390.5 A 1 1 0 1 1 194.5 390.5" fill="#6E6863" />
+<path d=" M 197 379.5 L 203 379.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 197 390.5 L 203 390.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="198" y="436" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">RabbitQueue</text></g></g>
+<g id="svc_cache" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_cache_filter_0" filterUnits="userSpaceOnUse" x="314.5" y="913" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_cache_filter_1" filterUnits="userSpaceOnUse" x="331.5" y="930" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_cache_filter_2" filterUnits="userSpaceOnUse" x="335.5" y="934" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 365.5 952 L 513.5 952 A 12 12 0 0 1 525.5 964 L 525.5 1052 A 12 12 0 0 1 513.5 1064 L 365.5 1064 A 12 12 0 0 1 353.5 1052 L 353.5 964 A 12 12 0 0 1 365.5 952 Z" fill="#FFFFFF" filter="url(#svc_cache_filter_0)" />
+<path d=" M 365.5 952 L 513.5 952 A 12 12 0 0 1 525.5 964 L 525.5 1052 A 12 12 0 0 1 513.5 1064 L 365.5 1064 A 12 12 0 0 1 353.5 1052 L 353.5 964 A 12 12 0 0 1 365.5 952 Z" fill="#FFFFFF" filter="url(#svc_cache_filter_1)" />
+<path d=" M 365.5 952 L 513.5 952 A 12 12 0 0 1 525.5 964 L 525.5 1052 A 12 12 0 0 1 513.5 1064 L 365.5 1064 A 12 12 0 0 1 353.5 1052 L 353.5 964 A 12 12 0 0 1 365.5 952 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_cache_filter_2)" />
+<path d=" M 430.5 962 L 448.5 962 A 10 10 0 0 1 458.5 972 L 458.5 990 A 10 10 0 0 1 448.5 1000 L 430.5 1000 A 10 10 0 0 1 420.5 990 L 420.5 972 A 10 10 0 0 1 430.5 962 Z" fill="#EFEEED" />
+<path d=" M 431.5 974.5 A 8 2.8 0 1 1 447.5 974.5 A 8 2.8 0 1 1 431.5 974.5 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 431.5 974.5 L 431.5 987.5 C 431.5 989 435.1 990.3 439.5 990.3 C 443.9 990.3 447.5 989 447.5 987.5 L 447.5 974.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 431.5 981 C 431.5 982.5 435.1 983.8 439.5 983.8 C 443.9 983.8 447.5 982.5 447.5 981" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="439.5" y="1032" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">RedisCache</text></g></g>
+<g id="svc_db" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_db_filter_0" filterUnits="userSpaceOnUse" x="542.5" y="913" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_db_filter_1" filterUnits="userSpaceOnUse" x="559.5" y="930" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_db_filter_2" filterUnits="userSpaceOnUse" x="563.5" y="934" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 593.5 952 L 741.5 952 A 12 12 0 0 1 753.5 964 L 753.5 1052 A 12 12 0 0 1 741.5 1064 L 593.5 1064 A 12 12 0 0 1 581.5 1052 L 581.5 964 A 12 12 0 0 1 593.5 952 Z" fill="#FFFFFF" filter="url(#svc_db_filter_0)" />
+<path d=" M 593.5 952 L 741.5 952 A 12 12 0 0 1 753.5 964 L 753.5 1052 A 12 12 0 0 1 741.5 1064 L 593.5 1064 A 12 12 0 0 1 581.5 1052 L 581.5 964 A 12 12 0 0 1 593.5 952 Z" fill="#FFFFFF" filter="url(#svc_db_filter_1)" />
+<path d=" M 593.5 952 L 741.5 952 A 12 12 0 0 1 753.5 964 L 753.5 1052 A 12 12 0 0 1 741.5 1064 L 593.5 1064 A 12 12 0 0 1 581.5 1052 L 581.5 964 A 12 12 0 0 1 593.5 952 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_db_filter_2)" />
+<path d=" M 658.5 962 L 676.5 962 A 10 10 0 0 1 686.5 972 L 686.5 990 A 10 10 0 0 1 676.5 1000 L 658.5 1000 A 10 10 0 0 1 648.5 990 L 648.5 972 A 10 10 0 0 1 658.5 962 Z" fill="#EFEEED" />
+<path d=" M 659.5 974.5 A 8 2.8 0 1 1 675.5 974.5 A 8 2.8 0 1 1 659.5 974.5 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 659.5 974.5 L 659.5 987.5 C 659.5 989 663.1 990.3 667.5 990.3 C 671.9 990.3 675.5 989 675.5 987.5 L 675.5 974.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 659.5 981 C 659.5 982.5 663.1 983.8 667.5 983.8 C 671.9 983.8 675.5 982.5 675.5 981" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="667.5" y="1032" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">PostgresClient</text></g></g>
+<g id="svc_gateway" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_gateway_filter_0" filterUnits="userSpaceOnUse" x="1044" y="61" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_gateway_filter_1" filterUnits="userSpaceOnUse" x="1061" y="78" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_gateway_filter_2" filterUnits="userSpaceOnUse" x="1065" y="82" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 1095 100 L 1243 100 A 12 12 0 0 1 1255 112 L 1255 200 A 12 12 0 0 1 1243 212 L 1095 212 A 12 12 0 0 1 1083 200 L 1083 112 A 12 12 0 0 1 1095 100 Z" fill="#FFFFFF" filter="url(#svc_gateway_filter_0)" />
+<path d=" M 1095 100 L 1243 100 A 12 12 0 0 1 1255 112 L 1255 200 A 12 12 0 0 1 1243 212 L 1095 212 A 12 12 0 0 1 1083 200 L 1083 112 A 12 12 0 0 1 1095 100 Z" fill="#FFFFFF" filter="url(#svc_gateway_filter_1)" />
+<path d=" M 1095 100 L 1243 100 A 12 12 0 0 1 1255 112 L 1255 200 A 12 12 0 0 1 1243 212 L 1095 212 A 12 12 0 0 1 1083 200 L 1083 112 A 12 12 0 0 1 1095 100 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_gateway_filter_2)" />
+<path d=" M 1160 110 L 1178 110 A 10 10 0 0 1 1188 120 L 1188 138 A 10 10 0 0 1 1178 148 L 1160 148 A 10 10 0 0 1 1150 138 L 1150 120 A 10 10 0 0 1 1160 110 Z" fill="#EFEEED" />
+<path d=" M 1178 129 A 9 9 0 1 1 1160 129 A 9 9 0 1 1 1178 129" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 1165 129 A 4 9 0 1 1 1173 129 A 4 9 0 1 1 1165 129 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 1160 129 L 1178 129" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 1161.2 124.6 L 1176.8 124.6" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 1161.2 133.4 L 1176.8 133.4" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1169" y="180" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">Tidewater Pay</text></g></g>
+<g id="svc_broker" class="architecture-node" opacity="1"><g><defs>
+<filter id="svc_broker_filter_0" filterUnits="userSpaceOnUse" x="770.5" y="913" width="250" height="190">
+  <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="transparent" />
+</filter>
+<filter id="svc_broker_filter_1" filterUnits="userSpaceOnUse" x="787.5" y="930" width="216" height="156">
+  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="transparent" />
+</filter>
+<filter id="svc_broker_filter_2" filterUnits="userSpaceOnUse" x="791.5" y="934" width="208" height="148">
+  <feDropShadow dx="0" dy="0" stdDeviation="0" flood-color="transparent" />
+</filter>
+</defs>
+<path d=" M 821.5 952 L 969.5 952 A 12 12 0 0 1 981.5 964 L 981.5 1052 A 12 12 0 0 1 969.5 1064 L 821.5 1064 A 12 12 0 0 1 809.5 1052 L 809.5 964 A 12 12 0 0 1 821.5 952 Z" fill="#FFFFFF" filter="url(#svc_broker_filter_0)" />
+<path d=" M 821.5 952 L 969.5 952 A 12 12 0 0 1 981.5 964 L 981.5 1052 A 12 12 0 0 1 969.5 1064 L 821.5 1064 A 12 12 0 0 1 809.5 1052 L 809.5 964 A 12 12 0 0 1 821.5 952 Z" fill="#FFFFFF" filter="url(#svc_broker_filter_1)" />
+<path d=" M 821.5 952 L 969.5 952 A 12 12 0 0 1 981.5 964 L 981.5 1052 A 12 12 0 0 1 969.5 1064 L 821.5 1064 A 12 12 0 0 1 809.5 1052 L 809.5 964 A 12 12 0 0 1 821.5 952 Z" fill="none" stroke="#E4E0DA" stroke-width="1" filter="url(#svc_broker_filter_2)" />
+<path d=" M 886.5 962 L 904.5 962 A 10 10 0 0 1 914.5 972 L 914.5 990 A 10 10 0 0 1 904.5 1000 L 886.5 1000 A 10 10 0 0 1 876.5 990 L 876.5 972 A 10 10 0 0 1 886.5 962 Z" fill="#EFEEED" />
+<path d=" M 889.5 972 L 901.5 972 A 2 2 0 0 1 903.5 974 L 903.5 977 A 2 2 0 0 1 901.5 979 L 889.5 979 A 2 2 0 0 1 887.5 977 L 887.5 974 A 2 2 0 0 1 889.5 972 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 889.5 983 L 901.5 983 A 2 2 0 0 1 903.5 985 L 903.5 988 A 2 2 0 0 1 901.5 990 L 889.5 990 A 2 2 0 0 1 887.5 988 L 887.5 985 A 2 2 0 0 1 889.5 983 Z" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 892 975.5 A 1 1 0 1 1 890 975.5 A 1 1 0 1 1 892 975.5" fill="#6E6863" />
+<path d=" M 892 986.5 A 1 1 0 1 1 890 986.5 A 1 1 0 1 1 892 986.5" fill="#6E6863" />
+<path d=" M 894.5 975.5 L 900.5 975.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d=" M 894.5 986.5 L 900.5 986.5" fill="none" stroke="#6E6863" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<text x="895.5" y="1032" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, sans-serif" font-weight="600" font-size="16px" fill="#1E293B">RabbitMQ</text></g></g>
+<g id="main_title_0" class="diagram-title"><g><text x="667.5" y="40" text-anchor="middle" dominant-baseline="hanging" font-family="Arial, -apple-system, system-ui, sans-serif" font-weight="600" font-size="20px" letter-spacing="-0.4" fill="#1C1917">harbor-orders architecture</text></g></g></svg>
