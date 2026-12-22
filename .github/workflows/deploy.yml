@@ -1,0 +1,28 @@
+name: Deploy (sample)
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment
+        required: true
+        default: staging
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build image
+        run: echo "docker build -t harbor-orders app/"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Apply manifests
+        run: echo "kubectl apply -f app/k8s/ (${{ inputs.environment }})"
+      - name: Wait for rollout
+        run: echo "kubectl rollout status deployment/harbor-orders-api"
