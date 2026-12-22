@@ -1,0 +1,62 @@
+# Harbor orders on Kubernetes (fictional). Multi-document YAML.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: harbor-orders-config
+data:
+  REDIS_URL: redis://harbor-cache:6379
+  AMQP_URL: amqp://harbor-queue:5672
+  LOG_LEVEL: info
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: harbor-orders-api
+  labels:
+    app: harbor-orders-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: harbor-orders-api
+  template:
+    metadata:
+      labels:
+        app: harbor-orders-api
+    spec:
+      containers:
+        - name: api
+          image: registry.example.com/harbor/orders:1.0.0
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: harbor-orders-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: harbor-orders-api
+spec:
+  selector:
+    app: harbor-orders-api
+  ports:
+    - port: 80
+      targetPort: 8080
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: harbor-orders
+spec:
+  rules:
+    - host: orders.harbor.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: harbor-orders-api
+                port:
+                  number: 80

@@ -1,0 +1,145 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "Harbor orders platform (fictional, for import testing only).",
+  "Resources": {
+    "HarborVpc": {
+      "Type": "AWS::EC2::VPC",
+      "Properties": {
+        "CidrBlock": "10.20.0.0/16"
+      }
+    },
+    "PublicSubnetA": {
+      "Type": "AWS::EC2::Subnet",
+      "Properties": {
+        "VpcId": {
+          "Ref": "HarborVpc"
+        },
+        "CidrBlock": "10.20.1.0/24"
+      }
+    },
+    "PrivateSubnetA": {
+      "Type": "AWS::EC2::Subnet",
+      "Properties": {
+        "VpcId": {
+          "Ref": "HarborVpc"
+        },
+        "CidrBlock": "10.20.11.0/24"
+      }
+    },
+    "OrdersLoadBalancer": {
+      "Type": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+      "Properties": {
+        "Type": "application",
+        "Subnets": [
+          {
+            "Ref": "PublicSubnetA"
+          }
+        ]
+      }
+    },
+    "HarborCluster": {
+      "Type": "AWS::ECS::Cluster",
+      "Properties": {
+        "ClusterName": "harbor"
+      }
+    },
+    "OrdersApiService": {
+      "Type": "AWS::ECS::Service",
+      "DependsOn": [
+        "OrdersDatabase"
+      ],
+      "Properties": {
+        "Cluster": {
+          "Ref": "HarborCluster"
+        },
+        "DesiredCount": 3,
+        "LaunchType": "FARGATE",
+        "NetworkConfiguration": {
+          "AwsvpcConfiguration": {
+            "Subnets": [
+              {
+                "Ref": "PrivateSubnetA"
+              }
+            ]
+          }
+        },
+        "Environment": [
+          {
+            "Name": "DATABASE_HOST",
+            "Value": {
+              "Fn::GetAtt": [
+                "OrdersDatabase",
+                "Endpoint.Address"
+              ]
+            }
+          },
+          {
+            "Name": "REDIS_HOST",
+            "Value": {
+              "Fn::GetAtt": [
+                "OrdersCache",
+                "RedisEndpoint.Address"
+              ]
+            }
+          },
+          {
+            "Name": "ORDER_EVENTS_URL",
+            "Value": {
+              "Ref": "OrderEventsQueue"
+            }
+          },
+          {
+            "Name": "LOAD_BALANCER",
+            "Value": {
+              "Fn::GetAtt": [
+                "OrdersLoadBalancer",
+                "DNSName"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "DbSubnetGroup": {
+      "Type": "AWS::RDS::DBSubnetGroup",
+      "Properties": {
+        "DBSubnetGroupDescription": "Harbor orders database subnets",
+        "SubnetIds": [
+          {
+            "Ref": "PrivateSubnetA"
+          }
+        ]
+      }
+    },
+    "OrdersDatabase": {
+      "Type": "AWS::RDS::DBInstance",
+      "Properties": {
+        "Engine": "postgres",
+        "DBInstanceClass": "db.t3.medium",
+        "AllocatedStorage": "20",
+        "DBSubnetGroupName": {
+          "Ref": "DbSubnetGroup"
+        },
+        "MasterUsername": "harbor",
+        "ManageMasterUserPassword": true
+      }
+    },
+    "OrdersCache": {
+      "Type": "AWS::ElastiCache::CacheCluster",
+      "Properties": {
+        "Engine": "redis",
+        "CacheNodeType": "cache.t3.small",
+        "NumCacheNodes": 1,
+        "CacheSubnetGroupName": {
+          "Ref": "DbSubnetGroup"
+        }
+      }
+    },
+    "OrderEventsQueue": {
+      "Type": "AWS::SQS::Queue",
+      "Properties": {
+        "QueueName": "harbor-order-events"
+      }
+    }
+  }
+}

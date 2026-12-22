@@ -1,0 +1,15 @@
+# EXPECTED: detected as OpenAPI (the top-level openapi key is visible to the sniffer), then the import fails
+# with "The selected parser could not read this content (INVALID_SYNTAX)". The message should point at a
+# line near the unclosed flow mapping on line 13 (the YAML parser reports line 14).
+openapi: 3.0.3
+info:
+  title: Broken sample
+  version: 1.0.0
+paths:
+  /orders:
+    get:
+      operationId: listOrders
+      responses:
+        '200': { description: ok
+        '404': { description: not found }
+components: {}

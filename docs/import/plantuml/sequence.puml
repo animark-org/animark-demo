@@ -1,0 +1,23 @@
+@startuml
+' Place an order (fictional)
+actor Customer
+participant "Orders API" as API
+participant "Risk service" as Risk
+participant "Inventory service" as Inv
+participant "Payment gateway" as Pay
+database "Orders DB" as DB
+Customer -> API : POST /orders
+API -> Risk : score(customer)
+Risk --> API : approved
+API -> Inv : reserve(lines)
+alt in stock
+  Inv --> API : reserved
+  API -> Pay : charge(total)
+  Pay --> API : approved
+  API -> DB : insert order
+  API --> Customer : 201 Created
+else out of stock
+  Inv --> API : unavailable
+  API --> Customer : 409 Conflict
+end
+@enduml

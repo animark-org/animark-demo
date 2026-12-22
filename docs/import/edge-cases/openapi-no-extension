@@ -1,0 +1,27 @@
+# EXPECTED: no file extension, so detection must rely on content only.
+# Detected as OpenAPI, high confidence ("top-level openapi version key"); default view sequence (2 operations).
+# Paste it. Dropping or uploading a file with no extension is refused by the file picker ("Unsupported file type"),
+# so the extension-less drag-in path should be reported as such.
+openapi: 3.0.3
+info:
+  title: Harbor Orders API (extension-less sample)
+  version: 1.0.0
+paths:
+  /orders:
+    post:
+      operationId: createOrder
+      responses:
+        '201':
+          description: Order created
+  /orders/{orderId}:
+    get:
+      operationId: getOrder
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: The order

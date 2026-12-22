@@ -1,0 +1,42 @@
+# Harbor orders architecture (fictional)
+direction: right
+
+customer: Customer {
+  shape: person
+}
+
+harbor: Harbor platform {
+  gateway: API Gateway
+  orders: Orders API
+  worker: Order worker
+  services: Domain services {
+    inventory: Inventory service
+    risk: Risk service
+  }
+  data: Data stores {
+    db: Orders DB {
+      shape: cylinder
+    }
+    cache: Cache {
+      shape: cylinder
+    }
+    queue: Order events {
+      shape: queue
+    }
+  }
+}
+
+payments: Payment gateway (external) {
+  shape: cloud
+}
+
+customer -> harbor.gateway: HTTPS
+harbor.gateway -> harbor.orders: route
+harbor.orders -> harbor.services.inventory: reserve
+harbor.orders -> harbor.services.risk: score
+harbor.orders -> harbor.data.db: read / write
+harbor.orders -> harbor.data.cache: cache
+harbor.orders -> harbor.data.queue: publish
+harbor.data.queue -> harbor.worker: consume
+harbor.worker -> harbor.data.db: update
+harbor.orders -> payments: charge

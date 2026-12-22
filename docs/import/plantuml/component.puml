@@ -1,0 +1,14 @@
+@startuml
+' Harbor components (fictional). No node/cloud/database keyword, so this should become a component diagram.
+package "Harbor" {
+  [Orders API] as API
+  [Order service] as OS
+  [Inventory service] as Inv
+  [Risk service] as Risk
+}
+[Payment gateway] as Pay
+API --> OS : calls
+OS --> Inv : reserve
+OS --> Risk : score
+OS --> Pay : charge
+@enduml

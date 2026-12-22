@@ -1,0 +1,79 @@
+asyncapi: 2.6.0
+info:
+  title: Harbor Order Events
+  version: 1.0.0
+  description: Fictional events published and consumed by the Harbor sample app (AsyncAPI 2.x).
+servers:
+  broker:
+    url: queue.harbor.example:5672
+    protocol: amqp
+    description: Fictional RabbitMQ broker
+channels:
+  orders.created:
+    description: Published by the orders API when an order is accepted.
+    publish:
+      operationId: onOrderCreated
+      summary: Inventory and risk workers receive new orders
+      message:
+        $ref: '#/components/messages/OrderCreated'
+  orders.paid:
+    description: Published by the payment worker after the gateway approves a charge.
+    subscribe:
+      operationId: sendOrderPaid
+      summary: Notify other services that an order was paid
+      message:
+        $ref: '#/components/messages/OrderPaid'
+  inventory.low:
+    description: Published by the inventory service when stock falls below the threshold.
+    subscribe:
+      operationId: sendInventoryLow
+      summary: Warn purchasing that a SKU is running low
+      message:
+        $ref: '#/components/messages/InventoryLow'
+components:
+  messages:
+    OrderCreated:
+      name: OrderCreated
+      contentType: application/json
+      payload:
+        $ref: '#/components/schemas/OrderCreated'
+    OrderPaid:
+      name: OrderPaid
+      contentType: application/json
+      payload:
+        $ref: '#/components/schemas/OrderPaid'
+    InventoryLow:
+      name: InventoryLow
+      contentType: application/json
+      payload:
+        $ref: '#/components/schemas/InventoryLow'
+  schemas:
+    OrderCreated:
+      type: object
+      required: [orderId, customerId]
+      properties:
+        orderId:
+          type: string
+          format: uuid
+        customerId:
+          type: string
+          format: uuid
+        totalCents:
+          type: integer
+    OrderPaid:
+      type: object
+      required: [orderId, amountCents]
+      properties:
+        orderId:
+          type: string
+          format: uuid
+        amountCents:
+          type: integer
+    InventoryLow:
+      type: object
+      required: [sku, available]
+      properties:
+        sku:
+          type: string
+        available:
+          type: integer

@@ -1,0 +1,88 @@
+# Harbor Orders GraphQL schema (fictional). Use it to test "Include root operations".
+scalar DateTime
+
+interface Node {
+  id: ID!
+}
+
+enum OrderStatus {
+  PENDING
+  PAID
+  SHIPPED
+  CANCELLED
+}
+
+type Customer implements Node {
+  id: ID!
+  email: String!
+  riskScore: Int!
+  createdAt: DateTime!
+  orders: [Order!]!
+}
+
+type Product implements Node {
+  id: ID!
+  sku: String!
+  name: String!
+  priceCents: Int!
+  stock: Stock
+}
+
+type Stock {
+  available: Int!
+  reserved: Int!
+  product: Product!
+}
+
+type Order implements Node {
+  id: ID!
+  status: OrderStatus!
+  customer: Customer!
+  lines: [OrderLine!]!
+  payments: [Payment!]!
+  createdAt: DateTime!
+}
+
+type OrderLine {
+  id: ID!
+  product: Product!
+  quantity: Int!
+  unitCents: Int!
+}
+
+type Payment implements Node {
+  id: ID!
+  order: Order!
+  amountCents: Int!
+  approved: Boolean!
+}
+
+input OrderLineInput {
+  sku: String!
+  quantity: Int!
+}
+
+input NewOrderInput {
+  customerId: ID!
+  lines: [OrderLineInput!]!
+}
+
+union SearchResult = Order | Product | Customer
+
+type Query {
+  order(id: ID!): Order
+  orders(customerId: ID, status: OrderStatus): [Order!]!
+  product(sku: String!): Product
+  search(text: String!): [SearchResult!]!
+}
+
+type Mutation {
+  createOrder(input: NewOrderInput!): Order!
+  cancelOrder(id: ID!): Order!
+  approvePayment(orderId: ID!): Payment!
+}
+
+type Subscription {
+  orderStatusChanged(orderId: ID!): Order!
+  stockChanged(sku: String!): Stock!
+}
